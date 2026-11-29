@@ -1,7 +1,8 @@
 # AI-Assisted Voice-of-Customer Analytics: Hotel Reviews and Guest Chats with Human-in-the-Loop Validation
+
 Turning two messy guest-feedback sources (public reviews and private guest-messaging chats) into an analytics-ready, human-validated dataset that tells a hotel what to fix first.
 
-**Stack:** Claude (LLM as annotator) · Google Sheets (live formulas, charts) · Excel · Tableau · Gmail / Google Drive connectors · manual blind validation
+**Stack:** Claude (LLM as annotator) · Excel (live formulas, charts) · Gmail / Google Drive connectors · manual blind validation
 
 ---
 
@@ -33,9 +34,8 @@ Turning two messy guest-feedback sources (public reviews and private guest-messa
 | Period | Aug 2021 – Sep 2026 | Late March – early May 2026 (7 weeks) |
 | Fields | Title, text, review and stay month, trip type, management response, solicited-review flag | Guest and staff messages, timestamps, response time, follow-up nudges |
 | Voice | A judgement of the whole stay | Mostly requests: early check-in, towels, reservation changes |
-Final aspect categories for each dataset: [`prompts/codebook.md`](prompts/codebook.md).
-
-Context data: the listing's overall rating breakdown, category scores, amenities and a comparable-hotel set. All of it is generalized in the public version.
+| Data privacy | Hotel name, brand, location, landmarks, guest and staff names and room numbers redacted; review IDs → `TA-001`; listing totals withheld | Hotel name, brand, location, guest and staff names and room numbers redacted; conversation IDs → `KP-001` |
+> **Remark:** Context data: datasets in [`1_dataset/`](1_dataset/), [`2_sentiment_and_aspect_analysis/`](2_sentiment_and_aspect_analysis/) and [`3_validation/`](3_validation/), with the codebook at [`1_dataset/codebook.md`](1_dataset/codebook.md).
 
 ---
 
@@ -71,7 +71,6 @@ A mid-range suburban hotel (`[HOTEL]`), seen through two channels:
 | Common Biggest problems | Room condition & maintainence and staff responsiveness appear in both channels, so they are the strongest categories to fix first |
 | "Drill-down: Facilities and Room Condition"  | Pests and broken fixtures | Digital-key problems |
 
-
 **So what for management**
 1. Pests and maintenance are the reputation risk. They show up in both channels, and in reviews they are always negative.
 2. Digital-key problems are almost invisible in public reviews but dominate chat requests. Fixing them is a quiet operational win.
@@ -88,7 +87,7 @@ A mid-range suburban hotel (`[HOTEL]`), seen through two channels:
 - **Aspects** (which service area a comment is about, and its sentiment): a blind sample. That is 84 of 247 Tripadvisor review-area pairs (34%) and 31 of 75 Kipsu chat-area pairs (41%). The datasets are small, so a large share was checked.
 
 **Validation strategy: a blind rater workbook**
-- An independent human rater labelled the records in an Excel workbook, using the same codebook as Claude and without seeing Claude's labels. The public version of the workbook is [`validation/Validation_Rater_Workbook_BLIND_anonymized.xlsx`](validation/Validation_Rater_Workbook_BLIND_anonymized.xlsx) (tabs: About, Instructions, Codebook, Tripadvisor_Rating, Kipsu_Rating, Results with live formulas and confusion matrices). The same content is also available as CSV files: [instructions](validation/rater_instructions.csv), [codebook](validation/rater_codebook.csv), [workbook structure and formulas](validation/workbook_structure.csv), and scored results for [Tripadvisor](validation/tripadvisor_overall_sentiment_validation.csv) and [Kipsu](validation/kipsu_overall_sentiment_validation.csv).
+- An independent human rater labelled the records in an Excel workbook, using the same codebook as Claude and without seeing Claude's labels. The public version is [`3_validation/sentiment_aspect_validation.xlsx`](3_validation/sentiment_aspect_validation.xlsx). It has the sentiment checks for both datasets, the confusion matrix and the aspect checks.
 - In Excel, `IF` marks each record as a match (1) or not (0), and `COUNTIF` turns the matches into agreement rates and sentiment counts by year.
 - For aspects, the rater confirmed or rejected each area Claude tagged (Claude's columns hidden) and added any area Claude missed.
 
@@ -137,7 +136,7 @@ Precision = TP / (TP + FP) shows how often Claude's tags are right. Recall = TP 
 
 ## 3. Can you reproduce it?
 
-Yes. **All prompts in one file: [`prompts/PROMPTS.md`](prompts/PROMPTS.md).** The full versioned library, with history and detail per stage, is in [`prompts/`](prompts/README.md):
+Yes. **All prompts in one file: [`reproducibility/versioned_prompts.md`](reproducibility/versioned_prompts.md).**
 
 | # | Stage | Done by |
 |---|---|---|
@@ -150,8 +149,8 @@ Yes. **All prompts in one file: [`prompts/PROMPTS.md`](prompts/PROMPTS.md).** Th
 | 07 | Anonymization | LLM redaction plus regex leftover scan |
 | 08 | Root-cause drill-down | LLM coding with a 22-sub-topic codebook |
 
-- [`prompts/codebook.md`](prompts/codebook.md): label rules, the final categories for each dataset and the drill-down sub-topics.
-- [`prompts/CHANGELOG.md`](prompts/CHANGELOG.md): every prompt and codebook version, dated, with the reason for each change.
+- [`reproducibility/codebook.md`](reproducibility/codebook.md): label rules, the final categories for each dataset and the drill-down sub-topics.
+- [`reproducibility/CHANGELOG.md`](reproducibility/CHANGELOG.md): every prompt and codebook version, dated, with the reason for each change.
 - Each prompt is marked **verbatim**, **derived** or **reconstructed from session**, so you know exactly what was run.
 
 ### How I worked with AI
@@ -159,6 +158,7 @@ Yes. **All prompts in one file: [`prompts/PROMPTS.md`](prompts/PROMPTS.md).** Th
 2. **I chose the aspects; AI applied them.** I picked the service areas to score from the hotel's business KPIs: room condition, cleanliness, check-in, service response and facilities. Claude then labelled overall sentiment and aspect sentiment for every review and chat (112 records), against a written codebook.
 3. **I checked overall and aspect sentiment separately, for each dataset.** An independent rater blind-scored overall sentiment for every record, and aspects on a sample: 34% of Tripadvisor and 41% of Kipsu review-area pairs. Claude matched on 88% of reviews and 82% of chats, with aspect precision and recall of 92%/93% and 84%/87%.
 4. **The check showed where to trust AI and where not.** Reviews were reliable. In chats, Claude read some polite requests as positive or negative, so Kipsu sentiment counts are treated with more caution.
+5. **I anonymized every dataset before publishing.** Hotel, brand, location, landmark, guest, staff and room details became placeholders (`[HOTEL]`, `[GUEST]`, `[ROOM]`), IDs became `TA-001` and `KP-001`, and listing totals were withheld. A final scan confirmed no identifiers remained.
 
 ## 4. Limitations
 
@@ -173,15 +173,16 @@ This is real hotel data. Before anything was shared:
 - exact dates were reduced to month;
 - a regex scan confirmed that no identifiers were left.
 
-
-Raw private chat data is not published here. Review text is kept out because it can be traced back by searching the review site.
+The published datasets contain anonymized review and chat text. Review wording is otherwise verbatim, so a sentence searched on the review site may still lead back to the original review.
 
 ## Repository structure
 
 ```
-github_repo/
-├── README.md          ← you are here
-├── images/            ← charts used in this README (SVG)
-├── validation/        ← blind rater workbook: instructions, codebook, scored results (anonymized)
-└── prompts/           ← versioned prompt library, codebook and changelog
+â”œâ”€â”€ README.md                          â† you are here
+â”œâ”€â”€ LICENSE
+â”œâ”€â”€ 1_dataset/                         â† cleaned, anonymized reviews and chats, plus the codebook
+â”œâ”€â”€ 2_sentiment_and_aspect_analysis/   â† overall and aspect-based sentiment
+â”œâ”€â”€ 3_validation/                      â† blind human check and confusion matrices
+â”œâ”€â”€ images/                            â† charts used in this README (SVG)
+â””â”€â”€ reproducibility/                   â† versioned prompts, codebook and changelog
 ```
