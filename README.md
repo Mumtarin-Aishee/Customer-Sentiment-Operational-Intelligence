@@ -2,7 +2,7 @@
 
 Turning two messy guest-feedback sources (public reviews and private guest-messaging chats) into an analytics-ready, human-validated dataset that tells a hotel what to fix first.
 
-**Stack:** Claude (LLM as annotator) · Excel (live formulas, charts) · Gmail / Google Drive connectors · manual blind validation
+**Stack:** Claude (LLM as annotator) · Excel (live formulas, charts) · Gmail / Google Drive connectors · human blind validation · confision matrix for result evaluation
 
 ---
 
