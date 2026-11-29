@@ -1,4 +1,4 @@
-# Hotel Guest Feedback: LLM-Assisted Sentiment and Root-Cause Analysis
+# AI-Assisted Voice-of-Customer Analytics: Hotel Reviews and Guest Chats with Human-in-the-Loop Validation
 
 Turning two messy guest-feedback sources (public reviews and private guest-messaging chats) into an analytics-ready, human-validated dataset that tells a hotel what to fix first.
 
