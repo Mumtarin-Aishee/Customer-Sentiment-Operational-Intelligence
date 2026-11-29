@@ -57,7 +57,7 @@ A mid-range suburban hotel (`[HOTEL]`), seen through two channels:
 
 ![Positive share of reviews by year: 2021 69%, 2022 40%, 2023 19%, 2024 14%, 2025 0%, 2026 82%](images/positive_share_by_year.svg)
 
-**What do we fix first?** Service areas ranked by how many reviews or chats are negative about them:
+**What do we fix first?** 
 
 ![Tripadvisor aspect sentiment sorted by negative reviews: Overall Guest Experience 21, Room Condition & Maintenance 16, Hotel Facilities & Amenities 10, Customer Service 9, Noise & Comfort 8, Housekeeping 6, Billing 6, Check-in 4, Breakfast 2, Location 0, Value 0](images/aspects_tripadvisor.svg)
 
@@ -68,12 +68,9 @@ A mid-range suburban hotel (`[HOTEL]`), seen through two channels:
 | | Tripadvisor reviews | Kipsu chats |
 |---|---|---|
 | What it captures | A judgement after the stay | Requests during the stay |
-| Negative share | 35% | 15% (the most comparable signal across the two) |
-| Strongest positives | Location, breakfast, friendly staff | Resolved requests: 62% of chats with a staff reply are positive |
-| Biggest problems | Room condition and pests, facilities, billing, complaint handling | Waiting for a reply (12 chats), room condition, cleanliness on arrival |
-| Over time | Positive share fell from 69% (2021) to 14% (2024), then rose to 82% (2026) | Staff replies mostly in the morning (9 of 14 chats) |
+| Common Biggest problems | room condition & maintainence appear in both channels, so they are the strongest root causes to fix first |
+| "Drill-down: Facilities and Room Condition"  | Pests and broken fixtures | Digital-key problems |
 
-**Where they agree:** both channels point to room condition, cleanliness, pests and follow-through on problems.
 
 **So what for management**
 1. Pests and maintenance are the reputation risk. They show up in both channels, and in reviews they are always negative.
