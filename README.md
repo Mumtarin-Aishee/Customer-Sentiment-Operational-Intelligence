@@ -67,8 +67,8 @@ A mid-range suburban hotel (`[HOTEL]`), seen through two channels:
 
 | | Tripadvisor reviews | Kipsu chats |
 |---|---|---|
-| Channel wise top pain points | Room condition & Maintenance, Hotel Facilities & Staff Responsiveness | Staff Responsiveness & Room condition & Maintenance |
-| Common Biggest problems | Room condition & maintainence and staff responsiveness appear in both channels, so they are the strongest root causes to fix first 
+| Channel wise top pain points | Room condition & Maintenance, Hotel Facilities, Staff Responsiveness | Staff Responsiveness, Room condition & Maintenance |
+| Common Biggest problems | Room condition & maintainence and staff responsiveness appear in both channels, so they are the strongest categories to fix first |
 | "Drill-down: Facilities and Room Condition"  | Pests and broken fixtures | Digital-key problems |
 
 
