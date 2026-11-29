@@ -178,11 +178,11 @@ The published datasets contain anonymized review and chat text. Review wording i
 ## Repository structure
 
 ```
-â”œâ”€â”€ README.md                          â† you are here
-â”œâ”€â”€ LICENSE
-â”œâ”€â”€ 1_dataset/                         â† cleaned, anonymized reviews and chats, plus the codebook
-â”œâ”€â”€ 2_sentiment_and_aspect_analysis/   â† overall and aspect-based sentiment
-â”œâ”€â”€ 3_validation/                      â† blind human check and confusion matrices
-â”œâ”€â”€ images/                            â† charts used in this README (SVG)
-â””â”€â”€ reproducibility/                   â† versioned prompts, codebook and changelog
+├── README.md                          ← you are here
+├── LICENSE
+├── 1_dataset/                         ← cleaned, anonymized reviews and chats, plus the codebook
+├── 2_sentiment_and_aspect_analysis/   ← overall and aspect-based sentiment
+├── 3_validation/                      ← blind human check and confusion matrices
+├── images/                            ← charts used in this README (SVG)
+└── reproducibility/                   ← versioned prompts, codebook and changelog
 ```
