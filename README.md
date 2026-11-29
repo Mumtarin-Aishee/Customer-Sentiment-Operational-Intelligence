@@ -173,7 +173,6 @@ This is real hotel data. Before anything was shared:
 - exact dates were reduced to month;
 - a regex scan confirmed that no identifiers were left.
 
-See [`prompts/07_anonymization.md`](prompts/07_anonymization.md).
 
 Raw private chat data is not published here. Review text is kept out because it can be traced back by searching the review site.
 
