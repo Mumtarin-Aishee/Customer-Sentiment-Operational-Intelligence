@@ -33,7 +33,7 @@ Turning two messy guest-feedback sources (public reviews and private guest-messa
 | Volume | 60 reviews (of about 230 on the listing) | 52 conversations · 140 emails · 167 messages |
 | Period | Aug 2021 – Sep 2026 | Late March – early May 2026 (7 weeks) |
 | Fields | Title, text, review and stay month, trip type, management response, solicited-review flag | Guest and staff messages, timestamps, response time, follow-up nudges |
-| Voice | A judgement of the whole stay | Mostly requests: early check-in, towels, reservation changes |
+| Data type (original source) | Unstructured text | Unstructured conversational text |
 | Data privacy | Hotel name, brand, location, landmarks, guest and staff names and room numbers redacted; review IDs → `TA-001`; listing totals withheld | Hotel name, brand, location, guest and staff names and room numbers redacted; conversation IDs → `KP-001` |
 > **Remark:** Context data: datasets in [`1_dataset/`](1_dataset/), [`2_sentiment_and_aspect_analysis/`](2_sentiment_and_aspect_analysis/) and [`3_validation/`](3_validation/), with the codebook at [`1_dataset/codebook.md`](1_dataset/codebook.md).
 
