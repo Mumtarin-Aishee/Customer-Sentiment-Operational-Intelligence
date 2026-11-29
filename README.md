@@ -68,7 +68,7 @@ A mid-range suburban hotel (`[HOTEL]`), seen through two channels:
 | | Tripadvisor reviews | Kipsu chats |
 |---|---|---|
 | What it captures | A judgement after the stay | Requests during the stay |
-| Common Biggest problems | room condition & maintainence appear in both channels, so they are the strongest root causes to fix first |
+| Common Biggest problems | room condition & maintainence appear in both channels, so they are the strongest root causes to fix first 
 | "Drill-down: Facilities and Room Condition"  | Pests and broken fixtures | Digital-key problems |
 
 
