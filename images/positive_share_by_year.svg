@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Positive share of Tripadvisor reviews by year</title>
+  <desc id="d">Share of reviews labelled Positive: 2021 69% (13 reviews), 2022 40% (10), 2023 19% (16), 2024 14% (7), 2025 0% (3), 2026 82% (11).</desc>
+  <rect x="0" y="0" width="760" height="330" rx="8" fill="#ffffff"/>
+  <text x="20" y="30" font-size="18" font-weight="bold" fill="#1f2328">Positive share of reviews by year (Tripadvisor)</text>
+  <text x="20" y="51" font-size="13" fill="#57606a">% of reviews labelled Positive · yearly samples are small, so read this as a direction, not a precise trend</text>
+
+  <!-- y gridlines: y = 250 - pct * 1.8 -->
+  <g stroke="#d0d7de" stroke-width="1">
+    <line x1="70" y1="250" x2="730" y2="250"/>
+    <line x1="70" y1="205" x2="730" y2="205" stroke-dasharray="3 3"/>
+    <line x1="70" y1="160" x2="730" y2="160" stroke-dasharray="3 3"/>
+    <line x1="70" y1="115" x2="730" y2="115" stroke-dasharray="3 3"/>
+    <line x1="70" y1="70"  x2="730" y2="70"  stroke-dasharray="3 3"/>
+  </g>
+  <g font-size="12" fill="#57606a" text-anchor="end">
+    <text x="62" y="254">0%</text>
+    <text x="62" y="209">25%</text>
+    <text x="62" y="164">50%</text>
+    <text x="62" y="119">75%</text>
+    <text x="62" y="74">100%</text>
+  </g>
+
+  <!-- line -->
+  <polyline points="100,125.8 220,178 340,215.8 460,224.8 580,250 700,102.4" fill="none" stroke="#93C572" stroke-width="3" stroke-linejoin="round"/>
+  <g fill="#93C572" stroke="#5E8C3A" stroke-width="2">
+    <circle cx="100" cy="125.8" r="6"/>
+    <circle cx="220" cy="178"   r="6"/>
+    <circle cx="340" cy="215.8" r="6"/>
+    <circle cx="460" cy="224.8" r="6"/>
+    <circle cx="580" cy="250"   r="6"/>
+    <circle cx="700" cy="102.4" r="6"/>
+  </g>
+  <g font-size="14" font-weight="bold" fill="#1f2328" text-anchor="middle">
+    <text x="100" y="112">69%</text>
+    <text x="220" y="164">40%</text>
+    <text x="340" y="202">19%</text>
+    <text x="460" y="211">14%</text>
+    <text x="580" y="236">0%</text>
+    <text x="700" y="89">82%</text>
+  </g>
+
+  <!-- x axis labels with sample sizes -->
+  <g font-size="13" fill="#1f2328" text-anchor="middle">
+    <text x="100" y="272">2021</text>
+    <text x="220" y="272">2022</text>
+    <text x="340" y="272">2023</text>
+    <text x="460" y="272">2024</text>
+    <text x="580" y="272">2025</text>
+    <text x="700" y="272">2026</text>
+  </g>
+  <g font-size="11" fill="#57606a" text-anchor="middle">
+    <text x="100" y="289">n = 13</text>
+    <text x="220" y="289">n = 10</text>
+    <text x="340" y="289">n = 16</text>
+    <text x="460" y="289">n = 7</text>
+    <text x="580" y="289">n = 3</text>
+    <text x="700" y="289">n = 11</text>
+  </g>
+  <text x="20" y="316" font-size="11" fill="#57606a">n = reviews written that year (60 in total). 2025 has only 3 reviews.</text>
+</svg>

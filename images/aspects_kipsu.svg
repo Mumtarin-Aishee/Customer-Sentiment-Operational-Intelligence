@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="456" viewBox="0 0 800 456" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Kipsu chats: where conversations turn negative</title>
+  <desc id="d">Staff Responsiveness: 12 negative, 0 mixed, 0 neutral, 3 positive; Room Condition &amp; Maintenance: 4 negative, 0 mixed, 0 neutral, 0 positive; Room Assignment &amp; Changes: 3 negative, 0 mixed, 5 neutral, 0 positive; Hotel Facilities &amp; Amenities: 3 negative, 0 mixed, 3 neutral, 1 positive; Housekeeping &amp; Cleanliness: 3 negative, 0 mixed, 2 neutral, 0 positive; Billing &amp; Reservations: 2 negative, 0 mixed, 12 neutral, 4 positive; Customer Service &amp; Complaints: 2 negative, 0 mixed, 0 neutral, 0 positive; Check-in/Check-out: 0 negative, 0 mixed, 10 neutral, 4 positive; Breakfast: 0 negative, 0 mixed, 1 neutral, 0 positive; Location: 0 negative, 0 mixed, 1 neutral, 0 positive</desc>
+  <rect x="0" y="0" width="800" height="456" rx="8" fill="#ffffff"/>
+  <text x="20" y="30" font-size="18" font-weight="bold" fill="#1f2328">Kipsu chats: where conversations turn negative</text>
+  <text x="20" y="51" font-size="13" fill="#57606a">Chats mentioning each area, by sentiment · sorted by negative chats, so the top bars are what to fix first</text>
+  <text x="258" y="99" font-size="13" fill="#1f2328" text-anchor="end">Staff Responsiveness</text>
+  <rect x="270" y="84" width="312" height="20" fill="#800020"/>
+  <text x="426" y="99" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">12</text>
+  <rect x="582" y="84" width="78" height="20" fill="#93C572"/>
+  <text x="621" y="99" font-size="12" font-weight="bold" fill="#1f2328" text-anchor="middle">3</text>
+  <text x="668" y="99" font-size="12" fill="#57606a">15</text>
+  <text x="258" y="129" font-size="13" fill="#1f2328" text-anchor="end">Room Condition &amp; Maintenance</text>
+  <rect x="270" y="114" width="104" height="20" fill="#800020"/>
+  <text x="322" y="129" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+  <text x="382" y="129" font-size="12" fill="#57606a">4</text>
+  <text x="258" y="159" font-size="13" fill="#1f2328" text-anchor="end">Room Assignment &amp; Changes</text>
+  <rect x="270" y="144" width="78" height="20" fill="#800020"/>
+  <text x="309" y="159" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+  <rect x="348" y="144" width="130" height="20" fill="#4169E1"/>
+  <text x="413" y="159" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">5</text>
+  <text x="486" y="159" font-size="12" fill="#57606a">8</text>
+  <text x="258" y="189" font-size="13" fill="#1f2328" text-anchor="end">Hotel Facilities &amp; Amenities</text>
+  <rect x="270" y="174" width="78" height="20" fill="#800020"/>
+  <text x="309" y="189" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+  <rect x="348" y="174" width="78" height="20" fill="#4169E1"/>
+  <text x="387" y="189" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+  <rect x="426" y="174" width="26" height="20" fill="#93C572"/>
+  <text x="439" y="189" font-size="12" font-weight="bold" fill="#1f2328" text-anchor="middle">1</text>
+  <text x="460" y="189" font-size="12" fill="#57606a">7</text>
+  <text x="258" y="219" font-size="13" fill="#1f2328" text-anchor="end">Housekeeping &amp; Cleanliness</text>
+  <rect x="270" y="204" width="78" height="20" fill="#800020"/>
+  <text x="309" y="219" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+  <rect x="348" y="204" width="52" height="20" fill="#4169E1"/>
+  <text x="374" y="219" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+  <text x="408" y="219" font-size="12" fill="#57606a">5</text>
+  <text x="258" y="249" font-size="13" fill="#1f2328" text-anchor="end">Billing &amp; Reservations</text>
+  <rect x="270" y="234" width="52" height="20" fill="#800020"/>
+  <text x="296" y="249" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+  <rect x="322" y="234" width="312" height="20" fill="#4169E1"/>
+  <text x="478" y="249" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">12</text>
+  <rect x="634" y="234" width="104" height="20" fill="#93C572"/>
+  <text x="686" y="249" font-size="12" font-weight="bold" fill="#1f2328" text-anchor="middle">4</text>
+  <text x="746" y="249" font-size="12" fill="#57606a">18</text>
+  <text x="258" y="279" font-size="13" fill="#1f2328" text-anchor="end">Customer Service &amp; Complaints</text>
+  <rect x="270" y="264" width="52" height="20" fill="#800020"/>
+  <text x="296" y="279" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+  <text x="330" y="279" font-size="12" fill="#57606a">2</text>
+  <text x="258" y="309" font-size="13" fill="#1f2328" text-anchor="end">Check-in/Check-out</text>
+  <rect x="270" y="294" width="260" height="20" fill="#4169E1"/>
+  <text x="400" y="309" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">10</text>
+  <rect x="530" y="294" width="104" height="20" fill="#93C572"/>
+  <text x="582" y="309" font-size="12" font-weight="bold" fill="#1f2328" text-anchor="middle">4</text>
+  <text x="642" y="309" font-size="12" fill="#57606a">14</text>
+  <text x="258" y="339" font-size="13" fill="#1f2328" text-anchor="end">Breakfast</text>
+  <rect x="270" y="324" width="26" height="20" fill="#4169E1"/>
+  <text x="283" y="339" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+  <text x="304" y="339" font-size="12" fill="#57606a">1</text>
+  <text x="258" y="369" font-size="13" fill="#1f2328" text-anchor="end">Location</text>
+  <rect x="270" y="354" width="26" height="20" fill="#4169E1"/>
+  <text x="283" y="369" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+  <text x="304" y="369" font-size="12" fill="#57606a">1</text>
+  <rect x="20" y="397" width="14" height="14" fill="#800020"/>
+  <text x="40" y="408" font-size="13" fill="#1f2328">Negative</text>
+  <rect x="170" y="397" width="14" height="14" fill="#E2725B"/>
+  <text x="190" y="408" font-size="13" fill="#1f2328">Mixed</text>
+  <rect x="320" y="397" width="14" height="14" fill="#4169E1"/>
+  <text x="340" y="408" font-size="13" fill="#1f2328">Neutral (request)</text>
+  <rect x="470" y="397" width="14" height="14" fill="#93C572"/>
+  <text x="490" y="408" font-size="13" fill="#1f2328">Positive</text>
+  <text x="620" y="408" font-size="12" fill="#57606a">grey number = chats mentioning</text>
+  <text x="20" y="432" font-size="11" fill="#57606a">Noise &amp; Comfort and Overall Guest Experience were not raised in chats. Neutral = a request or question, not a complaint.</text>
+</svg>

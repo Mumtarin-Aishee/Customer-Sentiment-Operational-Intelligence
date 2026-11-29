@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="200" viewBox="0 0 760 200" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Tripadvisor reviews: sentiment mix</title>
+  <desc id="d">100% stacked bar of 60 reviews: Positive 43.3% (26), Mixed 18.3% (11), Neutral 3.3% (2), Negative 35.0% (21).</desc>
+  <rect x="0" y="0" width="760" height="200" rx="8" fill="#ffffff"/>
+  <text x="20" y="32" font-size="18" font-weight="bold" fill="#1f2328">Tripadvisor reviews: sentiment mix</text>
+  <text x="20" y="54" font-size="13" fill="#57606a">60 reviews, Aug 2021 – Sep 2026 · % of reviews (count)</text>
+
+  <!-- 100% stacked bar: widths = count / 60 * 720 -->
+  <rect x="20"  y="72" width="312" height="50" fill="#93C572"/>
+  <rect x="332" y="72" width="132" height="50" fill="#E2725B"/>
+  <rect x="464" y="72" width="24"  height="50" fill="#4169E1"/>
+  <rect x="488" y="72" width="252" height="50" fill="#800020"/>
+
+  <text x="176" y="103" font-size="15" font-weight="bold" fill="#1f2328" text-anchor="middle">43.3%</text>
+  <text x="398" y="103" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">18.3%</text>
+  <text x="614" y="103" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">35.0%</text>
+  <!-- narrow segment: label below with a tick -->
+  <line x1="476" y1="122" x2="476" y2="132" stroke="#57606a" stroke-width="1"/>
+  <text x="476" y="146" font-size="13" font-weight="bold" fill="#1f2328" text-anchor="middle">3.3%</text>
+
+  <!-- legend -->
+  <rect x="20"  y="168" width="14" height="14" fill="#93C572"/>
+  <text x="40"  y="180" font-size="13" fill="#1f2328">Positive 43.3% (26)</text>
+  <rect x="200" y="168" width="14" height="14" fill="#E2725B"/>
+  <text x="220" y="180" font-size="13" fill="#1f2328">Mixed 18.3% (11)</text>
+  <rect x="380" y="168" width="14" height="14" fill="#4169E1"/>
+  <text x="400" y="180" font-size="13" fill="#1f2328">Neutral 3.3% (2)</text>
+  <rect x="560" y="168" width="14" height="14" fill="#800020"/>
+  <text x="580" y="180" font-size="13" fill="#1f2328">Negative 35.0% (21)</text>
+</svg>

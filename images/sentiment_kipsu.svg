@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="200" viewBox="0 0 760 200" font-family="Arial, Helvetica, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Kipsu guest chats: sentiment mix</title>
+  <desc id="d">100% stacked bar of 52 conversations: Positive 15.4% (8), Mixed 1.9% (1), Neutral 67.3% (35), Negative 15.4% (8).</desc>
+  <rect x="0" y="0" width="760" height="200" rx="8" fill="#ffffff"/>
+  <text x="20" y="32" font-size="18" font-weight="bold" fill="#1f2328">Kipsu guest chats: sentiment mix</text>
+  <text x="20" y="54" font-size="13" fill="#57606a">52 conversations, late Mar – early May 2026 · % of conversations (count)</text>
+
+  <!-- 100% stacked bar: widths = count / 52 * 720 -->
+  <rect x="20"     y="72" width="110.77" height="50" fill="#93C572"/>
+  <rect x="130.77" y="72" width="13.85"  height="50" fill="#E2725B"/>
+  <rect x="144.62" y="72" width="484.62" height="50" fill="#4169E1"/>
+  <rect x="629.24" y="72" width="110.76" height="50" fill="#800020"/>
+
+  <text x="75.4"  y="103" font-size="15" font-weight="bold" fill="#1f2328" text-anchor="middle">15.4%</text>
+  <text x="386.9" y="103" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">67.3%</text>
+  <text x="684.6" y="103" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">15.4%</text>
+  <!-- narrow segment: label below with a tick -->
+  <line x1="137.7" y1="122" x2="137.7" y2="132" stroke="#57606a" stroke-width="1"/>
+  <text x="137.7" y="146" font-size="13" font-weight="bold" fill="#1f2328" text-anchor="middle">1.9%</text>
+
+  <!-- legend -->
+  <rect x="20"  y="168" width="14" height="14" fill="#93C572"/>
+  <text x="40"  y="180" font-size="13" fill="#1f2328">Positive 15.4% (8)</text>
+  <rect x="200" y="168" width="14" height="14" fill="#E2725B"/>
+  <text x="220" y="180" font-size="13" fill="#1f2328">Mixed 1.9% (1)</text>
+  <rect x="380" y="168" width="14" height="14" fill="#4169E1"/>
+  <text x="400" y="180" font-size="13" fill="#1f2328">Neutral 67.3% (35)</text>
+  <rect x="560" y="168" width="14" height="14" fill="#800020"/>
+  <text x="580" y="180" font-size="13" fill="#1f2328">Negative 15.4% (8)</text>
+</svg>
