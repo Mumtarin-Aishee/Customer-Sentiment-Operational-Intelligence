@@ -3,6 +3,6 @@ Step,Instruction
 2,"Read the Codebook tab first. Apply its rules literally; when unsure, choose the closest label, set confidence to Medium or Low and explain in notes."
 3,"Tripadvisor_Rating: for each review choose, type guest star rating,  overall_sentiment and confidence. "
 4,"For every area a record mentions, choose its sentiment in that area's column. Leave other areas blank."
-5,"Kipsu_Rating: judge the guest's own words. Staff replies are context only. Lines starting ""Transfer from Hilton chat"" are system summaries."
+5,"Kipsu_Rating: judge the guest's own words. Staff replies are context only. Lines starting ""Transfer from [PARENT BRAND] chat"" are system summaries."
 6,"Records are in random order and use codes (T001, K001). Fill every row, then return this file to the analyst. Expected time: about 2-3 hours for all 112 records."
 7,Privacy: Kipsu chats contain guest data. Do not copy them elsewhere; delete your copy after returning it.
