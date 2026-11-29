@@ -1,8 +1,7 @@
 # AI-Assisted Voice-of-Customer Analytics: Hotel Reviews and Guest Chats with Human-in-the-Loop Validation
-
 Turning two messy guest-feedback sources (public reviews and private guest-messaging chats) into an analytics-ready, human-validated dataset that tells a hotel what to fix first.
 
-**Stack:** Claude (LLM as annotator) · Google Sheets (live formulas, charts) · Excel · Gmail / Google Drive connectors · manual blind validation
+**Stack:** Claude (LLM as annotator) · Google Sheets (live formulas, charts) · Excel · Tableau · Gmail / Google Drive connectors · manual blind validation
 
 ---
 
