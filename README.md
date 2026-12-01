@@ -119,8 +119,6 @@ Matrices behind the heatmaps: [`4_emotion_analysis_lx/`](4_emotion_analysis_lx/)
 3. **Digital-key problems are almost invisible in public reviews** but are the most common facilities request in chat (5 of 7 facilities chats). Fixing them is a quiet operational win.
 4. **Chat response time is the biggest service gap** guests experience during the stay.
 
-> Why counts and not "net sentiment"? A -100% net score from 2 conversations looks like the worst area but isn't. The dashboards rank problem areas by the **number** of negative records and repeated themes instead. LX adds intensity: counts show **how often** a problem occurs, emotion shows **how much it hurts**. Priority uses both.
-
 ---
 
 ## 4. Model Evaluation
