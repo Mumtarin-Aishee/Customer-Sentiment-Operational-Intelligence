@@ -89,9 +89,10 @@ Reviews and guest chat messages were split into sentences. Each sentence was sco
 ![Kipsu aspect × emotion heatmap (guest messages only): courtesy excluded, n ≥ 7](images/heatmap_kipsu_lx.png)
 
 **Key findings**
+Anger and Discontent largely overlap (109 of 112 review sentences), so Anger reads as "strong discontent".
 1. **Pests are the most severe issue.** Tripadvisor (n=15 sentences): 60% Anger, 93% Discontent, Trust −0.47, against a baseline of 26% Anger and 41% Discontent across all review sentences (n=421).
 2. **Process issues are the angriest public complaints but calm in chat.** However, Room Assignment appears with lowest trust in reviews and 39%  Discontent in chat 
-3. **Room Condition is negative in both channels:** 31% Anger in each, with 60% Discontent in reviews (n=75) and 77% in chats (n=13), the highest Discontent in the chat data.
+3. **Room Condition is negative in both channels:** 31% Anger in each, with 60% Discontent in reviews (n=75) and 77% in chats (n=13), the highest Discontent in the chat data. 
 4. **Strengths:** Breakfast (88% Contentment, Sentiment +0.52, n=25) and Location (Sentiment +0.52, lowest Anger at 2%, n=44).
 
 Matrices behind the heatmaps: [`4_emotion_analysis_lx/`](4_emotion_analysis_lx/).
@@ -141,7 +142,7 @@ Matrices behind the heatmaps: [`4_emotion_analysis_lx/`](4_emotion_analysis_lx/)
 - In Excel, `IF` marks each record as a match (1) or not (0), and `COUNTIF` turns the matches into agreement rates and sentiment counts by year.
 - For aspects, the rater confirmed or rejected each area Claude tagged (Claude's columns hidden) and added any area Claude missed.
 
-### Results
+### Model Evaluation : Confusion Matrix
 
 | | Tripadvisor | Kipsu |
 |---|---|---|
@@ -150,29 +151,6 @@ Matrices behind the heatmaps: [`4_emotion_analysis_lx/`](4_emotion_analysis_lx/)
 | Aspect precision / recall | 92% / 93% | 84% / 87% |
 | Aspect sentiment agreement | 94% (kappa 0.85) | 81% (kappa 0.69) |
 
-### Confusion matrix: overall sentiment
-
-Rows = human rater, columns = Claude; the diagonal is agreement.
-
-**Tripadvisor (60 reviews)**
-
-| Rater ↓ · Claude → | Positive | Mixed | Neutral | Negative | Total |
-|---|---|---|---|---|---|
-| Positive | **26** | 3 | 1 | 0 | 30 |
-| Mixed | 0 | **6** | 0 | 1 | 7 |
-| Neutral | 0 | 1 | **1** | 0 | 2 |
-| Negative | 0 | 1 | 0 | **20** | 21 |
-| Total | 26 | 11 | 2 | 21 | 60 |
-
-**Kipsu (51 rated chats)**
-
-| Rater ↓ · Claude → | Positive | Mixed | Neutral | Negative | Total |
-|---|---|---|---|---|---|
-| Positive | **3** | 0 | 0 | 0 | 3 |
-| Mixed | 0 | **0** | 0 | 0 | 0 |
-| Neutral | 4 | 1 | **32** | 1 | 38 |
-| Negative | 0 | 0 | 3 | **7** | 10 |
-| Total | 7 | 1 | 35 | 8 | 51 |
 
 **What the matrices show**
 - **Reviews:** Claude never mixes up Positive and Negative. Its misses are around Mixed: three reviews the rater called Positive, Claude called Mixed, because it counted minor complaints.
@@ -231,7 +209,7 @@ Precision = TP / (TP + FP) shows how often Claude's tags are right. Recall = TP 
 3. **I checked overall and aspect sentiment separately, for each dataset.** An independent rater blind-scored overall sentiment for every record, and aspects on a sample: 34% of Tripadvisor and 41% of Kipsu review-area pairs. Claude matched on 88% of reviews and 82% of chats, with aspect precision and recall of 92%/93% and 84%/87%.
 4. **The check showed where to trust AI and where not.** Reviews were reliable. In chats, Claude read some polite requests as positive or negative, so Kipsu sentiment counts are treated with more caution.
 5. **I anonymized every dataset before publishing.** Hotel, brand, location, landmark, guest, staff and room details became placeholders (`[HOTEL]`, `[GUEST]`, `[ROOM]`), IDs became `TA-001` and `KP-001`, and listing totals were withheld. A final scan confirmed no identifiers remained.
-6. **I used a research-validated model as a second lens.** I fed sentence-level data to LX, a model trained on writers' self-reported emotions, and tested a hypothesis I wrote in advance: room condition and pests drive anger and discontent. The data supported it most strongly for pests.
+6. **I used a research-validated model - Liguistic Extractor as a second lens .** I fed sentence-level data to LX, a model trained on writers' self-reported emotions, and tested a hypothesis I wrote in advance: room condition and pests drive anger and discontent. The data supported it most strongly for pests.
 
 ---
 
@@ -240,13 +218,8 @@ Precision = TP / (TP + FP) shows how often Claude's tags are right. Recall = TP 
 - **Small samples.** 60 reviews and 52 chats. Percentages built on 4–26 items move a lot when one item changes.
 - **Single property, mismatched timelines.** Tripadvisor reviews span 2021–2026, while the Kipsu conversations cover only 7 weeks (late March to early May 2026).
 - **Out of scope.** No claims about revenue, churn or retention. The data contains no bookings or spend, so the analysis does not pretend to measure them.
-- **Emotion analysis (LX) is descriptive.**
-  - LX scores were not validated against human labels, and the sentence-level aspect tags come from a single coder.
-  - Anger and Discontent largely overlap (109 of 112 review sentences), so Anger reads as "strong discontent".
-  - LX misses complaints described without emotion words, and scores politeness as Contentment (handled by excluding courtesy sentences).
-  - LX was trained on product and service reviews, not hotel chats, so some domain shift is likely.
-  - Rows with fewer than 7 sentences are hidden, and rows under 10 are shown in grey.
-
+- **Emotion analysis (LX) is descriptive.** LX scores were not validated against human labels, and the sentence-level aspect tags come from a single coder.
+- 
 ---
 
 ## 8. Repository structure
