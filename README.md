@@ -55,7 +55,7 @@ Turning two messy guest-feedback sources (public reviews and private guest-messa
 
 ---
 
-## 3. Findings : Emotional Matrix
+## 3. Findings : Prase vs Pain & Emotional Matrix
 
 A mid-range suburban hotel (`[HOTEL]`), seen through two channels.
 
