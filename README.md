@@ -182,6 +182,7 @@ Precision = TP / (TP + FP) shows how often Claude's tags are right. Recall = TP 
 
 - [`reproducibility/codebook.md`](reproducibility/codebook.md): label rules, the final categories for each dataset and the drill-down sub-topics.
 - [`reproducibility/03a_sentence_segmentation.md`](reproducibility/03a_sentence_segmentation.md) and [`reproducibility/03b_sentence_aspect_tagging.md`](reproducibility/03b_sentence_aspect_tagging.md): sentence splitting rules, sentence-level aspect tagging and the Building / Process grouping.
+- [`reproducibility/method_comparison.csv`](reproducibility/method_comparison.csv): methods compared side by side for reviews and chats (collection, preparation, sentiment, aspects, LX emotion analysis, limitations).
 - [`reproducibility/CHANGELOG.md`](reproducibility/CHANGELOG.md): every prompt and codebook version, dated, with the reason for each change.
 - Each prompt is marked **verbatim**, **derived** or **reconstructed from session**, so you know exactly what was run.
 
