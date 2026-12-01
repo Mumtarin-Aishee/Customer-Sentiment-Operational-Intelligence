@@ -202,8 +202,6 @@ Precision = TP / (TP + FP) shows how often Claude's tags are right. Recall = TP 
 
 **All prompts in one file: [`reproducibility/versioned_prompts.md`](reproducibility/versioned_prompts.md).**
 
-**How each source was collected, labelled and analysed, side by side: [`METHODOLOGY.md`](METHODOLOGY.md).**
-
 | # | Stage | Done by |
 |---|---|---|
 | 01 | Extraction | Reviews copied by hand (scraping is against the site's terms); chats read from email by the LLM |
@@ -256,7 +254,6 @@ Precision = TP / (TP + FP) shows how often Claude's tags are right. Recall = TP 
 ```
 ├── README.md                          ← you are here
 ├── LICENSE
-├── METHODOLOGY.md                     ← methods compared: reviews vs chats
 ├── 1_dataset/                         ← cleaned, anonymized reviews and chats, plus the codebook
 ├── 2_sentiment_and_aspect_analysis/   ← overall and aspect-based sentiment
 ├── 3_validation/                      ← blind human check and confusion matrices
