@@ -88,7 +88,7 @@ A mid-range suburban hotel (`[HOTEL]`), seen through two channels.
 
 ### Aspect Based findings
 
-- Customer pain ponts during and after stay are different. Customers most frequently repetitive pain point mentioned after-stay in Tripadvisor is regarding Room condition & maintenance. Staff responsiveness in Kipsu chat found as the biggest red flag. 
+- Customer pain ponts during and after stay are different. Customers most frequently repetitive pain point mentioned after-stay in Tripadvisor is regarding Room condition & maintenance. During stay, staff responsiveness in Kipsu chat is the biggest red flag. 
 
 
 ### Aspect × Emotional Intensity (Sentence-level, LX)
