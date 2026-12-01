@@ -80,13 +80,13 @@ A mid-range suburban hotel (`[HOTEL]`), seen through two channels.
 - **Reviewers are polarized, not lukewarm.** Only 3% of reviews are neutral: guests either love the stay (43%) or have a bad one (35%), so fixing the problems behind the bad stays will move the rating.
 - **Most Kipsu chats are routine requests, not complaints.** Two in three chats are simple asks like early check-in or towels; the 15% that are negative, mostly guests left waiting for a reply, are where the front desk should act.
 
-### Aspect Based Sentiment Analysis : 
+### Aspect Based Sentiment Analysis 
 
 ![Tripadvisor aspect sentiment sorted by negative reviews: Overall Guest Experience 21, Room Condition & Maintenance 16, Hotel Facilities & Amenities 10, Customer Service 9, Noise & Comfort 8, Housekeeping 6, Billing 6, Check-in 4, Breakfast 2, Location 0, Value 0](images/aspects_tripadvisor.svg)
 
 ![Kipsu aspect sentiment sorted by negative chats: Staff Responsiveness 12, Room Condition & Maintenance 4, Room Assignment 3, Hotel Facilities & Amenities 3, Housekeeping 3, Billing 2, Customer Service 2, Check-in 0, Breakfast 0, Location 0](images/aspects_kipsu.svg)
 
-### Aspect Based findings
+### Aspect-based findings : What are the pain points?
 
 - Customer pain ponts during and after stay are different. Customers most frequently repetitive pain point mentioned after-stay in Tripadvisor is regarding Room condition & maintenance. During stay, staff responsiveness in Kipsu chat is the biggest red flag. 
 
@@ -99,7 +99,7 @@ Reviews and guest chat messages were split into sentences. Each sentence was sco
 
 ![Kipsu aspect × emotion heatmap (guest messages only): courtesy excluded, n ≥ 7](images/heatmap_kipsu_lx.png)
 
-**Key findings**
+**Emotion-Matrix findings :  Root Causes behind Pain Points**
 
 1. **Pests are the most severe issue.** Tripadvisor (n=15 sentences): 60% Anger, 93% Discontent, Trust −0.47, against a baseline of 26% Anger and 41% Discontent across all review sentences (n=421).
 2. Room Assignment appears with lowest trust in reviews and 39%  Discontent in chat
@@ -108,14 +108,14 @@ Reviews and guest chat messages were split into sentences. Each sentence was sco
 
 Matrices behind the heatmaps: [`4_emotion_analysis_lx/`](4_emotion_analysis_lx/).
 
-### Over time
+### Time-Series : 
 
 ![Positive share of reviews by year: 2021 69%, 2022 40%, 2023 19%, 2024 14%, 2025 0%, 2026 82%](images/positive_share_by_year.svg)
 
-### So what for management
+### So what for management : highest operational priority
 
 1. **Pests and maintenance are the reputation risk.** They show up in both channels, in reviews they are always negative, and pests carry the strongest emotion of any issue (93% Discontent, 60% Anger).
-2. **Recover process issues during the stay.** Refunds and wrong-room assignments arrive as calm requests in chat but are the angriest public complaints. A same-day fix is cheap; a 1-star review is not.
+2. **Room assignment needs attention** Need further analysis to find out ways to improve.
 3. **Digital-key problems are almost invisible in public reviews** but are the most common facilities request in chat (5 of 7 facilities chats). Fixing them is a quiet operational win.
 4. **Chat response time is the biggest service gap** guests experience during the stay.
 
