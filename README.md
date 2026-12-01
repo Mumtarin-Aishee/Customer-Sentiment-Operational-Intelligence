@@ -55,7 +55,7 @@ Turning two messy guest-feedback sources (public reviews and private guest-messa
 
 > **Remark:** Context data: datasets in [`1_dataset/`](1_dataset/), [`2_sentiment_and_aspect_analysis/`](2_sentiment_and_aspect_analysis/), [`3_validation/`](3_validation/) and [`4_emotion_analysis_lx/`](4_emotion_analysis_lx/), with the codebook at [`1_dataset/codebook.md`](1_dataset/codebook.md). Sentence-level LX outputs (one row per sentence with emotion scores) are the two `Emotional Matrix_Linguistic Extractor_*.csv` files in `1_dataset/`.
 
-### Privacy
+**Privacy**
 
 This is real hotel data. Before anything was shared:
 - the hotel, brand, location, guests, staff, room numbers and original IDs were replaced with placeholders (`[HOTEL]`, `Guest-01`, `TA-001`, `KP-001`…);
@@ -158,15 +158,6 @@ Matrices behind the heatmaps: [`4_emotion_analysis_lx/`](4_emotion_analysis_lx/)
 - **FN (false negative):** the rater finds an area Claude missed.
 
 Precision = TP / (TP + FP) shows how often Claude's tags are right. Recall = TP / (TP + FN) shows how much of what is really there Claude catches.
-
-### Emotion scoring (LX): what was and wasn't validated
-
-- **LX emotion scores were not checked against human labels.** They are used descriptively, to compare intensity across aspects and channels.
-- **Sentence-level aspect tags** were coded by Claude against the codebook, reading each sentence in its review or chat context. No second rater checked them.
-- **A spot-check of the LX output found three patterns:**
-  - Anger fires together with Discontent in 109 of 112 review sentences, so it behaves like "strong discontent" rather than a separate emotion.
-  - It misses complaints described without emotion words (for example, "the current one has dirt and stains on it").
-  - It scores polite "thank you" lines as Contentment, which is why courtesy sentences are excluded.
 
 ---
 
