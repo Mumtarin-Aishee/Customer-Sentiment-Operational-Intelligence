@@ -40,7 +40,7 @@ Turning two messy guest-feedback sources (public reviews and private guest-messa
 
 ---
 
-## 2. Data sources & Privacy
+## 2. Data sources
 
 | | Tripadvisor reviews (public) | Kipsu guest chats (private) |
 |---|---|---|
@@ -51,7 +51,7 @@ Turning two messy guest-feedback sources (public reviews and private guest-messa
 | Period | Aug 2021 – Sep 2026 | Late March – early May 2026 (7 weeks) |
 | Fields | Title, text, review and stay month, trip type, management response, solicited-review flag | Guest and staff messages, timestamps, response time, follow-up nudges |
 | Data type (original source) | Unstructured text | Unstructured conversational text |
-| Data privacy | Hotel name, brand, location, landmarks, guest and staff names and room numbers redacted; review IDs → `TA-001`; listing totals withheld | Hotel name, brand, location, guest and staff names and room numbers redacted; conversation IDs → `KP-001` |
+
 
 > **Remark:** Context data: datasets in [`1_dataset/`](1_dataset/), [`2_sentiment_and_aspect_analysis/`](2_sentiment_and_aspect_analysis/), [`3_validation/`](3_validation/) and [`4_emotion_analysis_lx/`](4_emotion_analysis_lx/), with the codebook at [`1_dataset/codebook.md`](1_dataset/codebook.md). Sentence-level LX outputs (one row per sentence with emotion scores) are the two `Emotional Matrix_Linguistic Extractor_*.csv` files in `1_dataset/`.
 
