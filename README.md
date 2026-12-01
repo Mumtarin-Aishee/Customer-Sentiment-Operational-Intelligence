@@ -82,11 +82,7 @@ A mid-range suburban hotel (`[HOTEL]`), seen through two channels.
 
 ### Aspect × Emotional Intensity (Sentence-level, LX)
 
-**Method.** Reviews and guest chat messages were split into sentences. Each sentence was scored for emotion by the Linguistic eXtractor (LX), a model fine-tuned on writers' self-reported emotions ([Ludwig et al., 2026](#9-references)), and tagged with the aspect it is about. Each cell shows the share of sentences carrying that emotion, or the mean Trust and Sentiment score (−1 to +1).
-
-- **Courtesy sentences excluded:** greetings, thanks and IDs ("Hello?", "Thank you!", "Confirmation [redacted]"). LX scores politeness as Contentment, so leaving them in would make chats look happier than they are (Kipsu Contentment falls from 25% to 4% once they are removed).
-- **Rows shown only where n ≥ 7** sentences; grey italic rows have n < 10.
-- **Building vs Process:** *Building* = the physical property (room condition including pests, housekeeping, facilities, noise). *Process* = how the hotel handles the guest (check-in, billing and reservations, room assignment, digital key, chat responsiveness). Full grouping in [`03b_sentence_aspect_tagging.md`](reproducibility/03b_sentence_aspect_tagging.md).
+Reviews and guest chat messages were split into sentences. Each sentence was scored for emotion by the Linguistic eXtractor (LX), a model fine-tuned on writers' self-reported emotions ([Ludwig et al., 2026](#9-references)), and tagged with the aspect it is about. Each cell shows the share of sentences carrying that emotion, or the mean Trust and Sentiment score (−1 to +1).
 
 ![Tripadvisor aspect × emotion heatmap: courtesy excluded, n ≥ 7](images/heatmap_tripadvisor_lx.png)
 
@@ -94,10 +90,9 @@ A mid-range suburban hotel (`[HOTEL]`), seen through two channels.
 
 **Key findings**
 1. **Pests are the most severe issue.** Tripadvisor (n=15 sentences): 60% Anger, 93% Discontent, Trust −0.47, against a baseline of 26% Anger and 41% Discontent across all review sentences (n=421).
-2. **Process issues are the angriest public complaints but calm in chat.** In reviews, process issues show 37% Anger and Trust −0.27 (n=52), led by Billing & Reservation (50% Anger, n=28) and Room Assignment (lowest Trust −0.50, n=14). In chats, the process group shows only 3% Anger (n=65), and check-in (n=21), early check-in (n=10) and billing (n=24) carry almost no emotion. Room Assignment is the exception in chat (39% Discontent, n=18). This is a pattern across channels, not proof that individual guests escalate.
+2. **Process issues are the angriest public complaints but calm in chat.** However, Room Assignment appears with lowest trust in reviews and 39%  Discontent in chat 
 3. **Room Condition is negative in both channels:** 31% Anger in each, with 60% Discontent in reviews (n=75) and 77% in chats (n=13), the highest Discontent in the chat data.
-4. **Annoyance is not outrage.** Bathroom & shower design is frequent in reviews (n=28) with 57% Discontent but only 18% Anger.
-5. **Strengths:** Breakfast (88% Contentment, Sentiment +0.52, n=25) and Location (Sentiment +0.52, lowest Anger at 2%, n=44).
+4. **Strengths:** Breakfast (88% Contentment, Sentiment +0.52, n=25) and Location (Sentiment +0.52, lowest Anger at 2%, n=44).
 
 Matrices behind the heatmaps: [`4_emotion_analysis_lx/`](4_emotion_analysis_lx/).
 
