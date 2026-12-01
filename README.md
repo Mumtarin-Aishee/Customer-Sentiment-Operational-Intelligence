@@ -76,9 +76,9 @@ Sentence-level emotion scoring using the Linguistic eXtractor
 ![Kipsu emotion heatmap](outputs/heatmap_kipsu.png)
 
 **Key findings**
-- **1. Pests are the most severe issue in the reviews. Tripadvisor (n=15): 60% Anger, 93% Discontent, Trust −0.47
-- **Process issues (Room Assignment & Change Requests, Billing & Reservation) are calm in private chat (3% Anger) but the angriest public complaints
-- **Room Condition is negative in both channels.31% Anger in each, with 60% Discontent on Tripadvisor (n=75) and 77% in Kipsu (n=13), the highest Discontent in the chat data.
+- Pests are the most severe issue in the reviews. Tripadvisor (n=15): 60% Anger, 93% Discontent, Trust −0.47
+- Process issues (Room Assignment & Change Requests, Billing & Reservation) are calm in private chat (3% Anger) but the angriest public complaints
+- Room Condition is negative in both channels.31% Anger in each, with 60% Discontent on Tripadvisor (n=75) and 77% in Kipsu (n=13), the highest Discontent in the chat data.
 
 ### Over time
 
