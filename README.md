@@ -86,9 +86,9 @@ A mid-range suburban hotel (`[HOTEL]`), seen through two channels.
 
 ![Kipsu aspect sentiment sorted by negative chats: Staff Responsiveness 12, Room Condition & Maintenance 4, Room Assignment 3, Hotel Facilities & Amenities 3, Housekeeping 3, Billing 2, Customer Service 2, Check-in 0, Breakfast 0, Location 0](images/aspects_kipsu.svg)
 
-### Key Findings
+### Aspect Based findings
 
-- Room condition & maintenance is a top pain point in both channels. Service responsiveness (Customer Service in reviews, Staff Responsiveness in chats) is the second shared theme.
+- Customer pain ponts during and after stay are different. Customers most frequently repetitive pain point mentioned after-stay in Tripadvisor is regarding Room condition & maintenance. Staff responsiveness in Kipsu chat found as the biggest red flag. 
 
 
 ### Aspect × Emotional Intensity (Sentence-level, LX)
@@ -102,8 +102,8 @@ Reviews and guest chat messages were split into sentences. Each sentence was sco
 **Key findings**
 
 1. **Pests are the most severe issue.** Tripadvisor (n=15 sentences): 60% Anger, 93% Discontent, Trust −0.47, against a baseline of 26% Anger and 41% Discontent across all review sentences (n=421).
-2. **Process issues are the angriest public complaints but calm in chat.** However, Room Assignment appears with lowest trust in reviews and 39%  Discontent in chat 
-3. **Room Condition is negative in both channels:** 31% Anger in each, with 60% Discontent in reviews (n=75) and 77% in chats (n=13), the highest Discontent in the chat data. 
+2. Room Assignment appears with lowest trust in reviews and 39%  Discontent in chat
+3. LX could not measure emotions regarding Staff responsiveness since there was no response on customer queries/complaints due to silence.  
 4. **Strengths:** Breakfast (88% Contentment, Sentiment +0.52, n=25) and Location (Sentiment +0.52, lowest Anger at 2%, n=44).
 
 Matrices behind the heatmaps: [`4_emotion_analysis_lx/`](4_emotion_analysis_lx/).
