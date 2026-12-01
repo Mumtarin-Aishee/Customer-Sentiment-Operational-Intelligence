@@ -53,7 +53,7 @@ Turning two messy guest-feedback sources (public reviews and private guest-messa
 | Data type (original source) | Unstructured text | Unstructured conversational text |
 | Data privacy | Hotel name, brand, location, landmarks, guest and staff names and room numbers redacted; review IDs → `TA-001`; listing totals withheld | Hotel name, brand, location, guest and staff names and room numbers redacted; conversation IDs → `KP-001` |
 
-> **Remark:** Context data: datasets in [`1_dataset/`](1_dataset/), [`2_sentiment_and_aspect_analysis/`](2_sentiment_and_aspect_analysis/), [`3_validation/`](3_validation/) and [`4_emotion_analysis_lx/`](4_emotion_analysis_lx/), with the codebook at [`1_dataset/codebook.md`](1_dataset/codebook.md).
+> **Remark:** Context data: datasets in [`1_dataset/`](1_dataset/), [`2_sentiment_and_aspect_analysis/`](2_sentiment_and_aspect_analysis/), [`3_validation/`](3_validation/) and [`4_emotion_analysis_lx/`](4_emotion_analysis_lx/), with the codebook at [`1_dataset/codebook.md`](1_dataset/codebook.md). Sentence-level LX outputs (one row per sentence with emotion scores) are the two `Emotional Matrix_Linguistic Extractor_*.csv` files in `1_dataset/`.
 
 ### Privacy
 
@@ -62,7 +62,7 @@ This is real hotel data. Before anything was shared:
 - exact dates were reduced to month;
 - a regex scan confirmed that no identifiers were left.
 
-The published datasets contain anonymized review and chat text. Review wording is otherwise verbatim, so a sentence searched on the review site may still lead back to the original review. The emotion analysis publishes only aggregated matrices, not sentence text.
+The published datasets contain anonymized review and chat text. Review wording is otherwise verbatim, so a sentence searched on the review site may still lead back to the original review. The sentence-level LX outputs in `1_dataset/` repeat the same anonymized text split into sentences, so the same caveat applies.
 
 ---
 
