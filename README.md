@@ -8,7 +8,7 @@ Turning two messy guest-feedback sources (public reviews and private guest-messa
 
 1. [Business situation](#1-business-situation)
 2. [Data sources](#2-data-sources)
-3. [What I found](#3-what-i-found)
+3. [What I found : Overall Sentiment × Aspect × Emotion (LX): findings](#3-what-i-found)
 4. [How I know the model is right](#4-how-i-know-the-model-is-right)
 5. [Can you reproduce it?](#5-can-you-reproduce-it)
 6. [How I worked with AI](#6-how-i-worked-with-ai)
@@ -55,11 +55,11 @@ Turning two messy guest-feedback sources (public reviews and private guest-messa
 
 ---
 
-## 3. Findings : Prase vs Pain & Emotional Matrix
+## 3. Findings 
 
 A mid-range suburban hotel (`[HOTEL]`), seen through two channels.
 
-### Sentiment mix
+### Overall Sentiment
 
 ![Tripadvisor reviews sentiment mix: Positive 43.3%, Mixed 18.3%, Neutral 3.3%, Negative 35.0%](images/sentiment_tripadvisor.svg)
 
@@ -69,19 +69,17 @@ A mid-range suburban hotel (`[HOTEL]`), seen through two channels.
 - **Reviewers are polarized, not lukewarm.** Only 3% of reviews are neutral: guests either love the stay (43%) or have a bad one (35%), so fixing the problems behind the bad stays will move the rating.
 - **Most Kipsu chats are routine requests, not complaints.** Two in three chats are simple asks like early check-in or towels; the 15% that are negative, mostly guests left waiting for a reply, are where the front desk should act.
 
-### Emotional Intensity (Sentence-level, LX)
+### Aspect × Emotional Intensity (Sentence-level, LX)
 
-Sentence-level emotion scoring using the Linguistic eXtractor (LX; Ludwig et al., 2026,
-arXiv:2602.15312), joined to hand-tagged aspects. Courtesy sentences excluded.
+Sentence-level emotion scoring using the Linguistic eXtractor 
 
 ![Tripadvisor emotion heatmap](outputs/heatmap_tripadvisor.png)
 ![Kipsu emotion heatmap](outputs/heatmap_kipsu.png)
 
 **Key findings**
-- **Pests** are the most severe issue: 93% Discontent, 60% Anger (n=15 sentences, 7 reviews).
-- **Process issues (Procedures, policies and systems) are calm in private chat (3% Anger) but the angriest public complaints
-  (37% Anger, lowest Trust)**, driven by refunds and wrong-room assignments.
-  Fix them during the stay, before guests post a review.
+- **1. Pests are the most severe issue in the reviews. Tripadvisor (n=15): 60% Anger, 93% Discontent, Trust −0.47
+- **Process issues (Room Assignment & Change Requests, Billing & Reservation) are calm in private chat (3% Anger) but the angriest public complaints
+- **Room Condition is negative in both channels.31% Anger in each, with 60% Discontent on Tripadvisor (n=75) and 77% in Kipsu (n=13), the highest Discontent in the chat data.
 
 ### Over time
 
