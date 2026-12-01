@@ -69,9 +69,19 @@ A mid-range suburban hotel (`[HOTEL]`), seen through two channels.
 - **Reviewers are polarized, not lukewarm.** Only 3% of reviews are neutral: guests either love the stay (43%) or have a bad one (35%), so fixing the problems behind the bad stays will move the rating.
 - **Most Kipsu chats are routine requests, not complaints.** Two in three chats are simple asks like early check-in or towels; the 15% that are negative, mostly guests left waiting for a reply, are where the front desk should act.
 
-### Praise vs pain
+### Emotional Intensity (Sentence-level, LX)
 
-![Praise vs Pain: Location 20/21, Breakfast 19/22, Friendly staff 22/32, Clean and comfortable rooms 19/30 versus Pests 6, Rooms in poor repair 16, Problem handling 9, Building issues 8+](images/praise_vs_pain.svg)
+Sentence-level emotion scoring using the Linguistic eXtractor (LX; Ludwig et al., 2026,
+arXiv:2602.15312), joined to hand-tagged aspects. Courtesy sentences excluded.
+
+![Tripadvisor emotion heatmap](outputs/heatmap_tripadvisor.png)
+![Kipsu emotion heatmap](outputs/heatmap_kipsu.png)
+
+**Key findings**
+- **Pests** are the most severe issue: 93% Discontent, 60% Anger (n=15 sentences, 7 reviews).
+- **Process issues (Procedures, policies and systems) are calm in private chat (3% Anger) but the angriest public complaints
+  (37% Anger, lowest Trust)**, driven by refunds and wrong-room assignments.
+  Fix them during the stay, before guests post a review.
 
 ### Over time
 
