@@ -28,3 +28,7 @@ Dates are when the change was made (Nov 2026). "Provenance" says whether the sta
 | 2026-11-27 | 07 Anonymization | v1–v1.2 | Public copies, notes tabs, rounded shares, formula-based text field | Public release | Derived from verbatim request |
 | 2026-11-29 | 08 Drill-down | v1 / v1.1 | 22-sub-topic codebook, coded rows, formula summary, charts | Root causes inside the two broadest categories | Derived from verbatim request |
 | 2026-11-29 | Prompt library | v1 | This folder | Reproducibility for the GitHub repo | n/a |
+| 2026-12-01 | 03a Sentence segmentation | v1–v1.2 | Split reviews and guest chat messages into sentences with stable IDs; guest-only Kipsu file; one name-like phrase masked | Input for LX emotion scoring | Rule-based script; see `03a_sentence_segmentation.md` |
+| 2026-12-01 | 03b Sentence aspect tagging | v1 | Sentence-level aspects, sub-topics, courtesy flag and Building / Process grouping | LX scores sentences, not whole reviews | Model-coded; see `03b_sentence_aspect_tagging.md` |
+| 2026-12-01 | 09 Emotion scoring | v1 | LX run on 454 review sentences and 167 guest chat sentences | Add emotional intensity to the aspect findings | Run by the owner in LX |
+| 2026-12-01 | 10 Aspect × emotion matrix | v1 / v1.1 | Matrices and heatmaps; courtesy excluded; published rows limited to n ≥ 7 | Remove politeness bias and tiny-sample cells | Derived from verbatim request |

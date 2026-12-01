@@ -1,19 +1,20 @@
 # AI-Assisted Voice-of-Customer Analytics: Hotel Reviews and Guest Chats with Human-in-the-Loop Validation
 
-Turning two messy guest-feedback sources (public reviews and private guest-messaging chats) into an analytics-ready, human-validated dataset that tells a hotel what to fix first.
+Turning two messy guest-feedback sources (public reviews and private guest-messaging chats) into an analytics-ready, human-validated dataset that tells a hotel what to fix first, and how strongly guests feel about it.
 
-**Stack:** Claude (LLM as annotator) · Linguistic eXtractor (LX) · Excel (live formulas, charts) · Gmail / Google Drive connectors · human blind validation · confusion matrix for result evaluation
+**Stack:** Claude (LLM as annotator) · Linguistic eXtractor (LX; Ludwig et al., 2026) for sentence-level emotion · Excel (live formulas, charts) · Gmail / Google Drive connectors · human blind validation · confusion matrix for result evaluation
 
 ## Contents
 
 1. [Business situation](#1-business-situation)
-2. [Data sources & Privacy](#2-data-sources)
-3. [Findings : Overall Sentiment × Aspect × Emotion (LX): findings](#3-what-i-found)
-4. [Model Evaluation](#4-how-i-know-the-model-is-right)
-5. [Reproducibility](#5-can-you-reproduce-it)
+2. [Data sources & Privacy](#2-data-sources--privacy)
+3. [Findings: Overall Sentiment × Aspect × Emotion (LX)](#3-findings)
+4. [Model Evaluation](#4-model-evaluation)
+5. [Reproducibility](#5-reproducibility)
 6. [How I worked with AI](#6-how-i-worked-with-ai)
 7. [Limitations](#7-limitations)
-8. [Repository structure](#9-repository-structure)
+8. [Repository structure](#8-repository-structure)
+9. [References](#9-references)
 
 ---
 
@@ -35,26 +36,37 @@ Turning two messy guest-feedback sources (public reviews and private guest-messa
 3. What are the root causes behind the main complaint areas?
 4. Which recurring complaints deserve the highest operational priority?
 5. What separates positive from negative experiences?
+6. How intensely do guests feel about each problem, and does that differ between private chat and public reviews?
 
 ---
 
-## 2. Data sources
+## 2. Data sources & Privacy
 
 | | Tripadvisor reviews (public) | Kipsu guest chats (private) |
 |---|---|---|
 | What it is | Reviews guests post after their stay | Text messages guests send the front desk before or during their stay, through the brand app and web chat |
 | How collected | Review pages copied by hand into a document (the site's terms forbid scraping) | Chat notification emails read through a mail connector |
 | Volume | 60 reviews (of about 230 on the listing) | 52 conversations · 140 emails · 167 messages |
+| Sentence level (for LX) | 454 sentences (421 after removing courtesy sentences) | 167 guest sentences (95 after removing courtesy sentences); staff replies excluded |
 | Period | Aug 2021 – Sep 2026 | Late March – early May 2026 (7 weeks) |
 | Fields | Title, text, review and stay month, trip type, management response, solicited-review flag | Guest and staff messages, timestamps, response time, follow-up nudges |
 | Data type (original source) | Unstructured text | Unstructured conversational text |
 | Data privacy | Hotel name, brand, location, landmarks, guest and staff names and room numbers redacted; review IDs → `TA-001`; listing totals withheld | Hotel name, brand, location, guest and staff names and room numbers redacted; conversation IDs → `KP-001` |
 
-> **Remark:** Context data: datasets in [`1_dataset/`](1_dataset/), [`2_sentiment_and_aspect_analysis/`](2_sentiment_and_aspect_analysis/) and [`3_validation/`](3_validation/), with the codebook at [`1_dataset/codebook.md`](1_dataset/codebook.md).
+> **Remark:** Context data: datasets in [`1_dataset/`](1_dataset/), [`2_sentiment_and_aspect_analysis/`](2_sentiment_and_aspect_analysis/), [`3_validation/`](3_validation/) and [`4_emotion_analysis_lx/`](4_emotion_analysis_lx/), with the codebook at [`1_dataset/codebook.md`](1_dataset/codebook.md).
+
+### Privacy
+
+This is real hotel data. Before anything was shared:
+- the hotel, brand, location, guests, staff, room numbers and original IDs were replaced with placeholders (`[HOTEL]`, `Guest-01`, `TA-001`, `KP-001`…);
+- exact dates were reduced to month;
+- a regex scan confirmed that no identifiers were left.
+
+The published datasets contain anonymized review and chat text. Review wording is otherwise verbatim, so a sentence searched on the review site may still lead back to the original review. The emotion analysis publishes only aggregated matrices, not sentence text.
 
 ---
 
-## 3. Findings 
+## 3. Findings
 
 A mid-range suburban hotel (`[HOTEL]`), seen through two channels.
 
@@ -70,15 +82,24 @@ A mid-range suburban hotel (`[HOTEL]`), seen through two channels.
 
 ### Aspect × Emotional Intensity (Sentence-level, LX)
 
-Sentence-level emotion scoring using the Linguistic eXtractor 
+**Method.** Reviews and guest chat messages were split into sentences. Each sentence was scored for emotion by the Linguistic eXtractor (LX), a model fine-tuned on writers' self-reported emotions ([Ludwig et al., 2026](#9-references)), and tagged with the aspect it is about. Each cell shows the share of sentences carrying that emotion, or the mean Trust and Sentiment score (−1 to +1).
 
-![Tripadvisor emotion heatmap](outputs/heatmap_tripadvisor.png)
-![Kipsu emotion heatmap](outputs/heatmap_kipsu.png)
+- **Courtesy sentences excluded:** greetings, thanks and IDs ("Hello?", "Thank you!", "Confirmation [redacted]"). LX scores politeness as Contentment, so leaving them in would make chats look happier than they are (Kipsu Contentment falls from 25% to 4% once they are removed).
+- **Rows shown only where n ≥ 7** sentences; grey italic rows have n < 10.
+- **Building vs Process:** *Building* = the physical property (room condition including pests, housekeeping, facilities, noise). *Process* = how the hotel handles the guest (check-in, billing and reservations, room assignment, digital key, chat responsiveness). Full grouping in [`03b_sentence_aspect_tagging.md`](reproducibility/03b_sentence_aspect_tagging.md).
+
+![Tripadvisor aspect × emotion heatmap: courtesy excluded, n ≥ 7](images/heatmap_tripadvisor_lx.png)
+
+![Kipsu aspect × emotion heatmap (guest messages only): courtesy excluded, n ≥ 7](images/heatmap_kipsu_lx.png)
 
 **Key findings**
-- Pests are the most severe issue in the reviews. Tripadvisor (n=15): 60% Anger, 93% Discontent, Trust −0.47
-- Process issues (Room Assignment & Change Requests, Billing & Reservation) are calm in private chat (3% Anger) but the angriest public complaints
-- Room Condition is negative in both channels.31% Anger in each, with 60% Discontent on Tripadvisor (n=75) and 77% in Kipsu (n=13), the highest Discontent in the chat data.
+1. **Pests are the most severe issue.** Tripadvisor (n=15 sentences): 60% Anger, 93% Discontent, Trust −0.47, against a baseline of 26% Anger and 41% Discontent across all review sentences (n=421).
+2. **Process issues are the angriest public complaints but calm in chat.** In reviews, process issues show 37% Anger and Trust −0.27 (n=52), led by Billing & Reservation (50% Anger, n=28) and Room Assignment (lowest Trust −0.50, n=14). In chats, the process group shows only 3% Anger (n=65), and check-in (n=21), early check-in (n=10) and billing (n=24) carry almost no emotion. Room Assignment is the exception in chat (39% Discontent, n=18). This is a pattern across channels, not proof that individual guests escalate.
+3. **Room Condition is negative in both channels:** 31% Anger in each, with 60% Discontent in reviews (n=75) and 77% in chats (n=13), the highest Discontent in the chat data.
+4. **Annoyance is not outrage.** Bathroom & shower design is frequent in reviews (n=28) with 57% Discontent but only 18% Anger.
+5. **Strengths:** Breakfast (88% Contentment, Sentiment +0.52, n=25) and Location (Sentiment +0.52, lowest Anger at 2%, n=44).
+
+Matrices behind the heatmaps: [`4_emotion_analysis_lx/`](4_emotion_analysis_lx/).
 
 ### Over time
 
@@ -94,21 +115,23 @@ Sentence-level emotion scoring using the Linguistic eXtractor
 
 | | Tripadvisor reviews | Kipsu chats |
 |---|---|---|
-| Channel wise top pain points | Room condition & Maintenance, Hotel Facilities, Staff Responsiveness | Staff Responsiveness, Room condition & Maintenance |
-| Common Biggest problems | Room condition & maintainence and staff responsiveness appear in both channels, so they are the strongest categories to fix first |
-| "Drill-down: Facilities and Room Condition"  | Pests and broken fixtures | Digital-key problems |
+| Channel-wise top pain points | Room Condition & Maintenance, Hotel Facilities, Customer Service | Staff Responsiveness, Room Condition & Maintenance |
+| Common biggest problems | Room condition & maintenance is a top pain point in both channels. Service responsiveness (Customer Service in reviews, Staff Responsiveness in chats) is the second shared theme. | |
+| Drill-down: Facilities and Room Condition | Pests and broken fixtures | Digital-key problems (frequent, but emotionally flat) |
+| Emotional signature (LX) | Process issues bring anger and lost trust; building issues bring discontent | Emotion is concentrated in room condition and housekeeping; process requests are calm |
 
 ### So what for management
 
-1. Pests and maintenance are the reputation risk. They show up in both channels, and in reviews they are always negative.
-2. Digital-key problems are almost invisible in public reviews but dominate chat requests. Fixing them is a quiet operational win.
-3. Chat response time is the biggest service gap guests experience during the stay.
+1. **Pests and maintenance are the reputation risk.** They show up in both channels, in reviews they are always negative, and pests carry the strongest emotion of any issue (93% Discontent, 60% Anger).
+2. **Recover process issues during the stay.** Refunds and wrong-room assignments arrive as calm requests in chat but are the angriest public complaints. A same-day fix is cheap; a 1-star review is not.
+3. **Digital-key problems are almost invisible in public reviews** but are the most common facilities request in chat (5 of 7 facilities chats). Fixing them is a quiet operational win.
+4. **Chat response time is the biggest service gap** guests experience during the stay.
 
-> Why counts and not "net sentiment"? A -100% net score from 2 conversations looks like the worst area but isn't. The dashboards rank problem areas by the **number** of negative records and repeated themes instead.
+> Why counts and not "net sentiment"? A -100% net score from 2 conversations looks like the worst area but isn't. The dashboards rank problem areas by the **number** of negative records and repeated themes instead. LX adds intensity: counts show **how often** a problem occurs, emotion shows **how much it hurts**. Priority uses both.
 
 ---
 
-## 4. How I know the model is right
+## 4. Model Evaluation
 
 **Model evaluation:** how accurately did Claude identify guest sentiment, complaints and service areas?
 
@@ -169,24 +192,38 @@ Rows = human rater, columns = Claude; the diagonal is agreement.
 
 Precision = TP / (TP + FP) shows how often Claude's tags are right. Recall = TP / (TP + FN) shows how much of what is really there Claude catches.
 
+### Emotion scoring (LX): what was and wasn't validated
+
+- **LX emotion scores were not checked against human labels.** They are used descriptively, to compare intensity across aspects and channels.
+- **Sentence-level aspect tags** were coded by Claude against the codebook, reading each sentence in its review or chat context. No second rater checked them.
+- **A spot-check of the LX output found three patterns:**
+  - Anger fires together with Discontent in 109 of 112 review sentences, so it behaves like "strong discontent" rather than a separate emotion.
+  - It misses complaints described without emotion words (for example, "the current one has dirt and stains on it").
+  - It scores polite "thank you" lines as Contentment, which is why courtesy sentences are excluded.
+
 ---
 
-## 5. Can you reproduce it?
+## 5. Reproducibility
 
-Yes. **All prompts in one file: [`reproducibility/versioned_prompts.md`](reproducibility/versioned_prompts.md).**
+**All prompts in one file: [`reproducibility/versioned_prompts.md`](reproducibility/versioned_prompts.md).**
 
 | # | Stage | Done by |
 |---|---|---|
 | 01 | Extraction | Reviews copied by hand (scraping is against the site's terms); chats read from email by the LLM |
 | 02 | Cleaning | LLM parsing and cleaning rules |
 | 03 | Sentiment & aspect tagging | LLM as annotator against written rules |
+| 03a | Sentence segmentation | Rule-based script (regex), with an exact-rebuild check |
+| 03b | Sentence-level aspect tagging | Claude, coding each sentence against the codebook; Building / Process grouping |
 | 04 | Codebook & category merges | Human decisions, applied and re-checked by the LLM |
 | 05 | Aggregation & dashboards | Spreadsheet formulas |
 | 06 | Validation & evaluation | Blind human rater, formula metrics, confusion matrices |
 | 07 | Anonymization | LLM redaction plus regex leftover scan |
 | 08 | Root-cause drill-down | LLM coding with a 22-sub-topic codebook |
+| 09 | Emotion scoring | LX, run by me on the sentence-level files (guest sentences only for Kipsu) |
+| 10 | Aspect × emotion matrix & heatmaps | Courtesy sentences excluded; rows with n ≥ 7 shown |
 
 - [`reproducibility/codebook.md`](reproducibility/codebook.md): label rules, the final categories for each dataset and the drill-down sub-topics.
+- [`reproducibility/03a_sentence_segmentation.md`](reproducibility/03a_sentence_segmentation.md) and [`reproducibility/03b_sentence_aspect_tagging.md`](reproducibility/03b_sentence_aspect_tagging.md): sentence splitting rules, sentence-level aspect tagging and the Building / Process grouping.
 - [`reproducibility/CHANGELOG.md`](reproducibility/CHANGELOG.md): every prompt and codebook version, dated, with the reason for each change.
 - Each prompt is marked **verbatim**, **derived** or **reconstructed from session**, so you know exactly what was run.
 
@@ -199,6 +236,7 @@ Yes. **All prompts in one file: [`reproducibility/versioned_prompts.md`](reprodu
 3. **I checked overall and aspect sentiment separately, for each dataset.** An independent rater blind-scored overall sentiment for every record, and aspects on a sample: 34% of Tripadvisor and 41% of Kipsu review-area pairs. Claude matched on 88% of reviews and 82% of chats, with aspect precision and recall of 92%/93% and 84%/87%.
 4. **The check showed where to trust AI and where not.** Reviews were reliable. In chats, Claude read some polite requests as positive or negative, so Kipsu sentiment counts are treated with more caution.
 5. **I anonymized every dataset before publishing.** Hotel, brand, location, landmark, guest, staff and room details became placeholders (`[HOTEL]`, `[GUEST]`, `[ROOM]`), IDs became `TA-001` and `KP-001`, and listing totals were withheld. A final scan confirmed no identifiers remained.
+6. **I used a research-validated model as a second lens.** I fed sentence-level data to LX, a model trained on writers' self-reported emotions, and tested a hypothesis I wrote in advance: room condition and pests drive anger and discontent. The data supported it most strongly for pests.
 
 ---
 
@@ -207,21 +245,16 @@ Yes. **All prompts in one file: [`reproducibility/versioned_prompts.md`](reprodu
 - **Small samples.** 60 reviews and 52 chats. Percentages built on 4–26 items move a lot when one item changes.
 - **Single property, mismatched timelines.** Tripadvisor reviews span 2021–2026, while the Kipsu conversations cover only 7 weeks (late March to early May 2026).
 - **Out of scope.** No claims about revenue, churn or retention. The data contains no bookings or spend, so the analysis does not pretend to measure them.
+- **Emotion analysis (LX) is descriptive.**
+  - LX scores were not validated against human labels, and the sentence-level aspect tags come from a single coder.
+  - Anger and Discontent largely overlap (109 of 112 review sentences), so Anger reads as "strong discontent".
+  - LX misses complaints described without emotion words, and scores politeness as Contentment (handled by excluding courtesy sentences).
+  - LX was trained on product and service reviews, not hotel chats, so some domain shift is likely.
+  - Rows with fewer than 7 sentences are hidden, and rows under 10 are shown in grey.
 
 ---
 
-## 8. Privacy
-
-This is real hotel data. Before anything was shared:
-- the hotel, brand, location, guests, staff, room numbers and original IDs were replaced with placeholders (`[HOTEL]`, `Guest-01`, `TA-001`, `KP-001`…);
-- exact dates were reduced to month;
-- a regex scan confirmed that no identifiers were left.
-
-The published datasets contain anonymized review and chat text. Review wording is otherwise verbatim, so a sentence searched on the review site may still lead back to the original review.
-
----
-
-## 9. Repository structure
+## 8. Repository structure
 
 ```
 ├── README.md                          ← you are here
@@ -229,6 +262,13 @@ The published datasets contain anonymized review and chat text. Review wording i
 ├── 1_dataset/                         ← cleaned, anonymized reviews and chats, plus the codebook
 ├── 2_sentiment_and_aspect_analysis/   ← overall and aspect-based sentiment
 ├── 3_validation/                      ← blind human check and confusion matrices
-├── images/                            ← charts used in this README (SVG)
-└── reproducibility/                   ← versioned prompts, codebook and changelog
+├── 4_emotion_analysis_lx/             ← aspect × emotion matrices (LX, sentence level)
+├── images/                            ← charts used in this README (SVG, PNG heatmaps)
+└── reproducibility/                   ← versioned prompts, sentence-level methods, codebook and changelog
 ```
+
+---
+
+## 9. References
+
+Ludwig, Danaher, Yang, Du, Lin, Abedin & Grewal (2026). *Extracting Consumer Insight from Text: A Large Language Model Approach to Emotion and Evaluation Measurement.* arXiv:2602.15312. https://arxiv.org/abs/2602.15312
