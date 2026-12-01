@@ -80,16 +80,27 @@ A mid-range suburban hotel (`[HOTEL]`), seen through two channels.
 - **Reviewers are polarized, not lukewarm.** Only 3% of reviews are neutral: guests either love the stay (43%) or have a bad one (35%), so fixing the problems behind the bad stays will move the rating.
 - **Most Kipsu chats are routine requests, not complaints.** Two in three chats are simple asks like early check-in or towels; the 15% that are negative, mostly guests left waiting for a reply, are where the front desk should act.
 
+### Aspect Based Sentiment Analysis : 
+
+![Tripadvisor aspect sentiment sorted by negative reviews: Overall Guest Experience 21, Room Condition & Maintenance 16, Hotel Facilities & Amenities 10, Customer Service 9, Noise & Comfort 8, Housekeeping 6, Billing 6, Check-in 4, Breakfast 2, Location 0, Value 0](images/aspects_tripadvisor.svg)
+
+![Kipsu aspect sentiment sorted by negative chats: Staff Responsiveness 12, Room Condition & Maintenance 4, Room Assignment 3, Hotel Facilities & Amenities 3, Housekeeping 3, Billing 2, Customer Service 2, Check-in 0, Breakfast 0, Location 0](images/aspects_kipsu.svg)
+
+### Key Findings
+
+- Room condition & maintenance is a top pain point in both channels. Service responsiveness (Customer Service in reviews, Staff Responsiveness in chats) is the second shared theme.
+
+
 ### Aspect × Emotional Intensity (Sentence-level, LX)
 
-Reviews and guest chat messages were split into sentences. Each sentence was scored for emotion by the Linguistic eXtractor (LX), a model fine-tuned on writers' self-reported emotions ([Ludwig et al., 2026](#9-references)), and tagged with the aspect it is about. Each cell shows the share of sentences carrying that emotion, or the mean Trust and Sentiment score (−1 to +1).
+Reviews and guest chat messages were split into sentences. Each sentence was scored for emotion by the Linguistic eXtractor (LX), a model fine-tuned on writers' self-reported emotions ([Ludwig et al., 2026](#9-references)), and tagged with the aspect it is about. Each cell shows the share of sentences carrying that emotion, or the mean Trust and Sentiment score (−1 to +1). Anger and Discontent largely overlap (109 of 112 review sentences), so Anger reads as "strong discontent".
 
 ![Tripadvisor aspect × emotion heatmap: courtesy excluded, n ≥ 7](images/heatmap_tripadvisor_lx.png)
 
 ![Kipsu aspect × emotion heatmap (guest messages only): courtesy excluded, n ≥ 7](images/heatmap_kipsu_lx.png)
 
 **Key findings**
-Anger and Discontent largely overlap (109 of 112 review sentences), so Anger reads as "strong discontent".
+
 1. **Pests are the most severe issue.** Tripadvisor (n=15 sentences): 60% Anger, 93% Discontent, Trust −0.47, against a baseline of 26% Anger and 41% Discontent across all review sentences (n=421).
 2. **Process issues are the angriest public complaints but calm in chat.** However, Room Assignment appears with lowest trust in reviews and 39%  Discontent in chat 
 3. **Room Condition is negative in both channels:** 31% Anger in each, with 60% Discontent in reviews (n=75) and 77% in chats (n=13), the highest Discontent in the chat data. 
@@ -100,21 +111,6 @@ Matrices behind the heatmaps: [`4_emotion_analysis_lx/`](4_emotion_analysis_lx/)
 ### Over time
 
 ![Positive share of reviews by year: 2021 69%, 2022 40%, 2023 19%, 2024 14%, 2025 0%, 2026 82%](images/positive_share_by_year.svg)
-
-### What do we fix first?
-
-![Tripadvisor aspect sentiment sorted by negative reviews: Overall Guest Experience 21, Room Condition & Maintenance 16, Hotel Facilities & Amenities 10, Customer Service 9, Noise & Comfort 8, Housekeeping 6, Billing 6, Check-in 4, Breakfast 2, Location 0, Value 0](images/aspects_tripadvisor.svg)
-
-![Kipsu aspect sentiment sorted by negative chats: Staff Responsiveness 12, Room Condition & Maintenance 4, Room Assignment 3, Hotel Facilities & Amenities 3, Housekeeping 3, Billing 2, Customer Service 2, Check-in 0, Breakfast 0, Location 0](images/aspects_kipsu.svg)
-
-### Reviews vs chats: what each channel tells you
-
-| | Tripadvisor reviews | Kipsu chats |
-|---|---|---|
-| Channel-wise top pain points | Room Condition & Maintenance, Hotel Facilities, Customer Service | Staff Responsiveness, Room Condition & Maintenance |
-| Common biggest problems | Room condition & maintenance is a top pain point in both channels. Service responsiveness (Customer Service in reviews, Staff Responsiveness in chats) is the second shared theme. | |
-| Drill-down: Facilities and Room Condition | Pests and broken fixtures | Digital-key problems (frequent, but emotionally flat) |
-| Emotional signature (LX) | Process issues bring anger and lost trust; building issues bring discontent | Emotion is concentrated in room condition and housekeeping; process requests are calm |
 
 ### So what for management
 
