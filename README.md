@@ -7,14 +7,13 @@ Turning two messy guest-feedback sources (public reviews and private guest-messa
 ## Contents
 
 1. [Business situation](#1-business-situation)
-2. [Data sources](#2-data-sources)
-3. [What I found : Overall Sentiment × Aspect × Emotion (LX): findings](#3-what-i-found)
-4. [How I know the model is right](#4-how-i-know-the-model-is-right)
-5. [Can you reproduce it?](#5-can-you-reproduce-it)
+2. [Data sources & Privacy](#2-data-sources)
+3. [Findings : Overall Sentiment × Aspect × Emotion (LX): findings](#3-what-i-found)
+4. [Model Evaluation](#4-how-i-know-the-model-is-right)
+5. [Reproducibility](#5-can-you-reproduce-it)
 6. [How I worked with AI](#6-how-i-worked-with-ai)
 7. [Limitations](#7-limitations)
-8. [Privacy](#8-privacy)
-9. [Repository structure](#9-repository-structure)
+8. [Repository structure](#9-repository-structure)
 
 ---
 
