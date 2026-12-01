@@ -1,0 +1,168 @@
+sentence_id,sentence_text,parent_id,sentence_index,message_index,sentence_in_message,speaker,is_guest,word_count,flag,month,weekday,hour_of_day,has_staff_reply,overall_sentiment,aspects_mentioned,Anger,Discontent,Contentment,Joy,Trust,Sentiment,Word Count
+KP-001-S02,Looking to add another day to my reservation,KP-001,2,2,1,guest,True,8,,Mar'26,Mon,18,Yes,Positive,Billing & Reservation Issues,0,0,0,0,0,0,8
+KP-001-S03,May 20th,KP-001,3,3,1,guest,True,2,short,Mar'26,Mon,18,Yes,Positive,Billing & Reservation Issues,0,0,0,0,0,0,2
+KP-001-S08,Yes,KP-001,8,5,1,guest,True,1,short,Mar'26,Mon,18,Yes,Positive,Billing & Reservation Issues,0,0,1,0,0,0,1
+KP-001-S13,Thank you,KP-001,13,7,1,guest,True,2,short,Mar'26,Mon,18,Yes,Positive,Billing & Reservation Issues,0,0,1,0,0,0,2
+KP-002-S01,Room request,KP-002,1,1,1,guest,True,2,short,Mar'26,Mon,19,No,Neutral,Housekeeping & Room Cleanliness,0,0,0,0,0,0,2
+KP-002-S02,Could someone bring up 2 rolls of toilet paper there's none in [ROOM],KP-002,2,2,1,guest,True,13,,Mar'26,Mon,19,No,Neutral,Housekeeping & Room Cleanliness,0,0,0,0,0,0,13
+KP-003-S02,My card was updated and the only thing changed was expiration [redacted] and code [redacted].,KP-003,2,2,1,guest,True,15,,Apr'26,Thu,12,No,Neutral,Staff Friendliness & Responsiveness; Billing & Reservation Issues,0,0,0,0,0,0,15
+KP-003-S03,Thank you!,KP-003,3,2,2,guest,True,2,short,Apr'26,Thu,12,No,Neutral,Staff Friendliness & Responsiveness; Billing & Reservation Issues,0,0,1,0,0,0,2
+KP-003-S04,Hello?,KP-003,4,3,1,guest,True,1,short,Apr'26,Thu,12,No,Neutral,Staff Friendliness & Responsiveness; Billing & Reservation Issues,0,0,0,0,0,0,1
+KP-004-S01,Can I pay the remaining balance for my reservation now and check in tomorrow?,KP-004,1,1,1,guest,True,14,,Apr'26,Thu,16,No,Neutral,Check-in/Check-out; Billing & Reservation Issues,0,0,0,0,0,0,14
+KP-004-S02,Good evening I was wondering if i can pay the remaining balance of the reservation i have this weekend early and check in tomorrow evening?,KP-004,2,2,1,guest,True,25,,Apr'26,Thu,16,No,Neutral,Check-in/Check-out; Billing & Reservation Issues,0,0,1,0,0,0,25
+KP-006-S01,"I'm currently at the [PARENT BRAND] on, [CITY].",KP-006,1,1,1,guest,True,8,,Apr'26,Thu,22,No,Negative,Room Condition & Maintenance,0,0,0,0,0,0,8
+KP-006-S02,And this room is unacceptable.,KP-006,2,1,2,guest,True,5,,Apr'26,Thu,22,No,Negative,Room Condition & Maintenance,1,1,0,0,0,-1,5
+KP-006-S03,The door seam doesn't seem to be attached anymore.,KP-006,3,1,3,guest,True,9,,Apr'26,Thu,22,No,Negative,Room Condition & Maintenance,0,1,0,0,0,0,9
+KP-006-S04,The brackets keeping the bathroom sink in tact is barely hanging on.,KP-006,4,1,4,guest,True,12,,Apr'26,Thu,22,No,Negative,Room Condition & Maintenance,0,1,0,0,0,0,12
+KP-006-S05,The door doesn't look like it's even salvageable.,KP-006,5,1,5,guest,True,8,,Apr'26,Thu,22,No,Negative,Room Condition & Maintenance,0,1,0,0,0,0,8
+KP-006-S06,Just so run down!,KP-006,6,1,6,guest,True,4,,Apr'26,Thu,22,No,Negative,Room Condition & Maintenance,1,1,0,0,0,-1,4
+KP-006-S07,Bathtub looks awful.,KP-006,7,1,7,guest,True,3,,Apr'26,Thu,22,No,Negative,Room Condition & Maintenance,1,1,0,0,0,-1,3
+KP-006-S08,I have photos.,KP-006,8,1,8,guest,True,3,,Apr'26,Thu,22,No,Negative,Room Condition & Maintenance,0,0,0,0,0,0,3
+KP-006-S09,Would you like me to send,KP-006,9,1,9,guest,True,6,,Apr'26,Thu,22,No,Negative,Room Condition & Maintenance,0,0,0,0,0,0,6
+KP-006-S10,[HOTEL],KP-006,10,2,1,guest,True,1,short,Apr'26,Thu,22,No,Negative,Room Condition & Maintenance,0,0,0,0,0,0,1
+KP-007-S02,I thought I was booking the correct hotel but it's the [OTHER HOTEL],KP-007,2,2,1,guest,True,13,,Apr'26,Sat,1,No,Neutral,Billing & Reservation Issues,0,0,0,0,-1,0,13
+KP-007-S03,I would like to switch the reservation but I think because it's within 24 hours it won't let me change,KP-007,3,3,1,guest,True,20,,Apr'26,Sat,1,No,Neutral,Billing & Reservation Issues,0,0,0,0,0,0,20
+KP-008-S04,Thank you so much,KP-008,4,3,1,guest,True,4,,Apr'26,Tue,9,Yes,Positive,Check-in/Check-out,0,0,1,0,0,0,4
+KP-009-S01,Room request,KP-009,1,1,1,guest,True,2,short,Apr'26,Tue,16,No,Neutral,Room Assignment & Change Requests,0,0,0,0,0,0,2
+KP-009-S02,Hi!,KP-009,2,2,1,guest,True,1,short,Apr'26,Tue,16,No,Neutral,Room Assignment & Change Requests,0,0,0,0,0,0,1
+KP-009-S03,I originally booked a room on the 4th floor on the other side is it possible to change I'm now room [ROOM] somehow?,KP-009,3,2,2,guest,True,23,,Apr'26,Tue,16,No,Neutral,Room Assignment & Change Requests,0,0,0,0,0,0,23
+KP-010-S01,I need extra towels,KP-010,1,1,1,guest,True,4,,Apr'26,Tue,22,No,Neutral,Staff Friendliness & Responsiveness; Housekeeping & Room Cleanliness,0,0,0,0,0,0,4
+KP-010-S02,I need extra towels,KP-010,2,2,1,guest,True,4,,Apr'26,Tue,22,No,Neutral,Staff Friendliness & Responsiveness; Housekeeping & Room Cleanliness,0,0,0,0,0,0,4
+KP-012-S02,Top floor would be great.,KP-012,2,2,1,guest,True,5,,Apr'26,Fri,15,No,Neutral,Hotel Facilities & Amenities; Room Assignment & Change Requests,0,1,1,0,0,0,5
+KP-012-S03,But anything off the first floor.,KP-012,3,2,2,guest,True,6,,Apr'26,Fri,15,No,Neutral,Hotel Facilities & Amenities; Room Assignment & Change Requests,0,0,0,0,0,0,6
+KP-012-S04,Thank you.,KP-012,4,2,3,guest,True,2,short,Apr'26,Fri,15,No,Neutral,Hotel Facilities & Amenities; Room Assignment & Change Requests,0,0,1,0,0,0,2
+KP-013-S02,Hello,KP-013,2,2,1,guest,True,1,short,Apr'26,Fri,18,No,Neutral,Staff Friendliness & Responsiveness; Room Assignment & Change Requests,0,0,0,0,0,0,1
+KP-014-S02,Is there a [TRANSIT] station near the hotel that will go to the [LANDMARK]?,KP-014,2,2,1,guest,True,14,,Apr'26,Sat,13,No,Neutral,Staff Friendliness & Responsiveness; Location,0,0,0,0,0,0,14
+KP-014-S03,Hello?,KP-014,3,3,1,guest,True,1,short,Apr'26,Sat,13,No,Neutral,Staff Friendliness & Responsiveness; Location,0,0,0,0,0,0,1
+KP-015-S02,My daughter will be checking in for room [ROOM].,KP-015,2,2,1,guest,True,9,,Apr'26,Sat,18,No,Neutral,Hotel Facilities & Amenities,0,0,0,0,0,0,9
+KP-015-S03,Digital key is not available yet so I can't share with her.,KP-015,3,2,2,guest,True,12,,Apr'26,Sat,18,No,Neutral,Hotel Facilities & Amenities,0,0,0,0,0,0,12
+KP-015-S04,Name: [redacted].,KP-015,4,2,3,guest,True,2,short,Apr'26,Sat,18,No,Neutral,Hotel Facilities & Amenities,0,0,0,0,0,0,2
+KP-015-S05,Confirmation [redacted],KP-015,5,3,1,guest,True,2,short,Apr'26,Sat,18,No,Neutral,Hotel Facilities & Amenities,0,0,0,0,0,0,2
+KP-016-S02,I am traveling from [PLACE] via [PLACE] and my flight is delayed,KP-016,2,2,1,guest,True,12,,Apr'26,Tue,23,No,Neutral,Billing & Reservation Issues,0,0,0,0,0,0,12
+KP-016-S03,can I change my reservation to tomorrow ?,KP-016,3,3,1,guest,True,8,,Apr'26,Tue,23,No,Neutral,Billing & Reservation Issues,0,0,0,0,0,0,8
+KP-017-S02,"Hello, I got here a little earlier than expected.",KP-017,2,2,1,guest,True,9,,Apr'26,Wed,13,Yes,Positive,Hotel Facilities & Amenities; Check-in/Check-out,0,0,0,0,0,0,9
+KP-017-S03,"Would my room, by chance, happen to be ready?",KP-017,3,2,2,guest,True,9,,Apr'26,Wed,13,Yes,Positive,Hotel Facilities & Amenities; Check-in/Check-out,0,0,0,0,0,0,9
+KP-017-S04,Thanks!,KP-017,4,2,3,guest,True,1,short,Apr'26,Wed,13,Yes,Positive,Hotel Facilities & Amenities; Check-in/Check-out,0,0,1,0,0,0,1
+KP-017-S07,"Yes, that would be great!",KP-017,7,4,1,guest,True,5,,Apr'26,Wed,13,Yes,Positive,Hotel Facilities & Amenities; Check-in/Check-out,0,0,1,0,0,1,5
+KP-017-S08,I appreciate your help!,KP-017,8,4,2,guest,True,4,,Apr'26,Wed,13,Yes,Positive,Hotel Facilities & Amenities; Check-in/Check-out,0,0,1,0,0,0,4
+KP-017-S11,"Yes, that would be awesome, thanks!",KP-017,11,6,1,guest,True,6,,Apr'26,Wed,13,Yes,Positive,Hotel Facilities & Amenities; Check-in/Check-out,0,0,1,1,0,1,6
+KP-017-S12,I'm,KP-017,12,7,1,guest,True,1,short,Apr'26,Wed,13,Yes,Positive,Hotel Facilities & Amenities; Check-in/Check-out,0,0,0,0,0,0,1
+KP-018-S02,I just checked out a room [ROOM].,KP-018,2,2,1,guest,True,7,,Apr'26,Thu,9,No,Negative,Room Condition & Maintenance,0,0,0,0,0,0,7
+KP-018-S03,I wanted to let you know that the bathroom sink is clogged and doesn't drain.,KP-018,3,2,2,guest,True,15,,Apr'26,Thu,9,No,Negative,Room Condition & Maintenance,0,1,0,0,0,0,15
+KP-018-S04,The shower has a leak in the corner that leaks on the floor.,KP-018,4,2,3,guest,True,13,,Apr'26,Thu,9,No,Negative,Room Condition & Maintenance,0,1,0,0,0,0,13
+KP-018-S05,The deadbolt does not work because the thing in the door is not the same size as the deadbolt.,KP-018,5,2,4,guest,True,19,,Apr'26,Thu,9,No,Negative,Room Condition & Maintenance,0,1,0,0,0,0,19
+KP-018-S06,Somebody almost walked in on me late yesterday afternoon.,KP-018,6,2,5,guest,True,9,,Apr'26,Thu,9,No,Negative,Room Condition & Maintenance,0,0,0,0,-1,0,9
+KP-019-S02,Please can you change my room number!,KP-019,2,2,1,guest,True,7,,Apr'26,Thu,21,No,Negative,Room Assignment & Change Requests,0,1,0,0,0,0,7
+KP-019-S03,I don't want to be in room [ROOM],KP-019,3,2,2,guest,True,8,,Apr'26,Thu,21,No,Negative,Room Assignment & Change Requests,0,1,0,0,0,0,8
+KP-020-S02,Hello?,KP-020,2,2,1,guest,True,1,short,Apr'26,Fri,13,No,Neutral,Staff Friendliness & Responsiveness; Check-in/Check-out,0,0,0,0,0,0,1
+KP-021-S02,Please rest my phone key,KP-021,2,2,1,guest,True,5,,Apr'26,Sun,6,No,Neutral,Hotel Facilities & Amenities,0,0,0,0,0,0,5
+KP-022-S01,Room request,KP-022,1,1,1,guest,True,2,short,Apr'26,Tue,18,No,Negative,Staff Friendliness & Responsiveness; Housekeeping & Room Cleanliness,0,0,0,0,0,0,2
+KP-022-S02,The room we were assigned is not clean,KP-022,2,2,1,guest,True,8,,Apr'26,Tue,18,No,Negative,Staff Friendliness & Responsiveness; Housekeeping & Room Cleanliness,1,1,0,0,0,-1,8
+KP-022-S03,in,KP-022,3,3,1,guest,True,1,short,Apr'26,Tue,18,No,Negative,Staff Friendliness & Responsiveness; Housekeeping & Room Cleanliness,0,0,0,0,0,0,1
+KP-022-S04,Room [ROOM],KP-022,4,4,1,guest,True,2,short,Apr'26,Tue,18,No,Negative,Staff Friendliness & Responsiveness; Housekeeping & Room Cleanliness,0,0,0,0,0,0,2
+KP-022-S05,Is not clean,KP-022,5,5,1,guest,True,3,,Apr'26,Tue,18,No,Negative,Staff Friendliness & Responsiveness; Housekeeping & Room Cleanliness,0,1,0,0,0,-1,3
+KP-022-S06,There are dirty towels and sheets everywhere,KP-022,6,6,1,guest,True,7,,Apr'26,Tue,18,No,Negative,Staff Friendliness & Responsiveness; Housekeeping & Room Cleanliness,1,1,0,0,-1,-1,7
+KP-022-S07,Hello.,KP-022,7,7,1,guest,True,1,short,Apr'26,Tue,18,No,Negative,Staff Friendliness & Responsiveness; Housekeeping & Room Cleanliness,0,0,0,0,0,0,1
+KP-022-S08,Can you help me?,KP-022,8,7,2,guest,True,4,,Apr'26,Tue,18,No,Negative,Staff Friendliness & Responsiveness; Housekeeping & Room Cleanliness,0,0,0,0,0,0,4
+KP-023-S02,Heads up I just got in the room.,KP-023,2,2,1,guest,True,8,,Apr'26,Tue,20,No,Neutral,Room Condition & Maintenance,0,0,0,0,0,0,8
+KP-023-S03,There is no problem on my end but the lamp that is above the couch is missing its lamp shade.,KP-023,3,2,2,guest,True,20,,Apr'26,Tue,20,No,Neutral,Room Condition & Maintenance,0,0,0,0,0,0,20
+KP-023-S04,So in summary it was like that when I arrived.,KP-023,4,2,3,guest,True,10,,Apr'26,Tue,20,No,Neutral,Room Condition & Maintenance,0,0,0,0,0,0,10
+KP-024-S03,Good morning!,KP-024,3,2,1,guest,True,2,short,Apr'26,Wed,6,Yes,Positive,Staff Friendliness & Responsiveness; Billing & Reservation Issues; Check-in/Check-out,0,0,1,0,0,1,2
+KP-024-S04,I'm just interested in knowing how much early check in is and how much the incidental fee is?,KP-024,4,2,2,guest,True,18,,Apr'26,Wed,6,Yes,Positive,Staff Friendliness & Responsiveness; Billing & Reservation Issues; Check-in/Check-out,0,0,0,0,0,0,18
+KP-024-S07,"Hi, Staff-02!",KP-024,7,4,1,guest,True,2,short,Apr'26,Wed,6,Yes,Positive,Staff Friendliness & Responsiveness; Billing & Reservation Issues; Check-in/Check-out,0,0,0,0,0,0,2
+KP-024-S08,Are there any rooms available right now?,KP-024,8,4,2,guest,True,7,,Apr'26,Wed,6,Yes,Positive,Staff Friendliness & Responsiveness; Billing & Reservation Issues; Check-in/Check-out,0,0,0,0,0,0,7
+KP-024-S11,Thank you so much!!,KP-024,11,6,1,guest,True,4,,Apr'26,Wed,6,Yes,Positive,Staff Friendliness & Responsiveness; Billing & Reservation Issues; Check-in/Check-out,0,0,1,0,0,0,4
+KP-024-S14,Thank you so very much,KP-024,14,8,1,guest,True,5,,Apr'26,Wed,6,Yes,Positive,Staff Friendliness & Responsiveness; Billing & Reservation Issues; Check-in/Check-out,0,0,1,0,0,0,5
+KP-024-S17,Omg!,KP-024,17,11,1,guest,True,1,short,Apr'26,Wed,6,Yes,Positive,Staff Friendliness & Responsiveness; Billing & Reservation Issues; Check-in/Check-out,0,0,0,1,0,0,1
+KP-024-S18,Amazing!,KP-024,18,11,2,guest,True,1,short,Apr'26,Wed,6,Yes,Positive,Staff Friendliness & Responsiveness; Billing & Reservation Issues; Check-in/Check-out,0,0,1,1,0,1,1
+KP-024-S19,Thank you!,KP-024,19,11,3,guest,True,2,short,Apr'26,Wed,6,Yes,Positive,Staff Friendliness & Responsiveness; Billing & Reservation Issues; Check-in/Check-out,0,0,1,0,0,0,2
+KP-024-S20,I'm on the way now.,KP-024,20,11,4,guest,True,5,,Apr'26,Wed,6,Yes,Positive,Staff Friendliness & Responsiveness; Billing & Reservation Issues; Check-in/Check-out,0,0,0,0,0,0,5
+KP-024-S21,Should I do the early check in on the app or just when I get there?,KP-024,21,11,5,guest,True,16,,Apr'26,Wed,6,Yes,Positive,Staff Friendliness & Responsiveness; Billing & Reservation Issues; Check-in/Check-out,0,0,0,0,0,0,16
+KP-024-S24,"Thank you so much, Staff-02!",KP-024,24,13,1,guest,True,5,,Apr'26,Wed,6,Yes,Positive,Staff Friendliness & Responsiveness; Billing & Reservation Issues; Check-in/Check-out,0,0,1,0,0,0,5
+KP-025-S03,11:30 am.,KP-025,3,3,1,guest,True,2,short,Apr'26,Thu,8,Yes,Neutral,Check-in/Check-out,0,0,0,0,0,0,2
+KP-025-S04,I spoke to front desk already.,KP-025,4,3,2,guest,True,6,,Apr'26,Thu,8,Yes,Neutral,Check-in/Check-out,0,0,0,0,0,0,6
+KP-025-S05,All good,KP-025,5,3,3,guest,True,2,short,Apr'26,Thu,8,Yes,Neutral,Check-in/Check-out,0,0,1,0,0,1,2
+KP-026-S03,Hello?,KP-026,3,2,1,guest,True,1,short,Apr'26,Thu,13,No,Neutral,Staff Friendliness & Responsiveness; Check-in/Check-out,0,0,0,0,0,0,1
+KP-027-S02,Can I check into the hotel tonight at 12?,KP-027,2,2,1,guest,True,9,,Apr'26,Sat,14,No,Neutral,Staff Friendliness & Responsiveness; Check-in/Check-out,0,0,0,0,0,0,9
+KP-027-S03,Hello?,KP-027,3,3,1,guest,True,1,short,Apr'26,Sat,14,No,Neutral,Staff Friendliness & Responsiveness; Check-in/Check-out,0,0,0,0,0,0,1
+KP-028-S02,I would like to request two extra sets of blankets/comforter sets for our room please,KP-028,2,2,1,guest,True,15,,Apr'26,Sat,14,No,Neutral,Housekeeping & Room Cleanliness,0,0,0,0,0,0,15
+KP-029-S02,Good morning I was wondering is it possible for a 11:00 check-in and can you add [additional guest] to my reservation,KP-029,2,2,1,guest,True,21,,Apr'26,Mon,6,No,Neutral,Billing & Reservation Issues; Check-in/Check-out,0,0,1,0,0,0,21
+KP-030-S02,What's the biggest room you have available?,KP-030,2,2,1,guest,True,7,,Apr'26,Tue,13,No,Neutral,Room Assignment & Change Requests,0,0,0,0,0,0,7
+KP-031-S02,I would like to just cancel my last night stay.,KP-031,2,2,1,guest,True,10,,Apr'26,Tue,13,No,Neutral,Billing & Reservation Issues,0,1,0,0,0,0,10
+KP-031-S03,New checkout date to be Friday 5/15 please.,KP-031,3,2,2,guest,True,8,,Apr'26,Tue,13,No,Neutral,Billing & Reservation Issues,0,0,0,0,0,0,8
+KP-032-S01,Do you have ketchup packets down there?,KP-032,1,1,1,guest,True,7,,Apr'26,Tue,18,No,Neutral,Staff Friendliness & Responsiveness; Breakfast,0,0,0,0,0,0,7
+KP-032-S02,Do you have any ketchup down there?,KP-032,2,2,1,guest,True,7,,Apr'26,Tue,18,No,Neutral,Staff Friendliness & Responsiveness; Breakfast,0,0,0,0,0,0,7
+KP-032-S03,Thank you!,KP-032,3,2,2,guest,True,2,short,Apr'26,Tue,18,No,Neutral,Staff Friendliness & Responsiveness; Breakfast,0,0,1,0,0,0,2
+KP-033-S02,I was wondering is it possible for me to get a 12:00 check-out,KP-033,2,2,1,guest,True,13,,Apr'26,Thu,0,No,Neutral,Check-in/Check-out,0,0,0,0,0,0,13
+KP-034-S02,"Hello, I wanted to let you all know that I will be unable to make it to my reservation.",KP-034,2,2,1,guest,True,19,,Apr'26,Thu,7,Yes,Positive,Billing & Reservation Issues,0,0,0,0,0,0,19
+KP-034-S03,"I understand that I am not able to get any refund for my stay, but I wanted to give a heads up so that someone else could reserve the room.",KP-034,3,2,2,guest,True,30,,Apr'26,Thu,7,Yes,Positive,Billing & Reservation Issues,0,0,0,0,0,0,30
+KP-034-S05,Thank you so much!,KP-034,5,4,1,guest,True,4,,Apr'26,Thu,7,Yes,Positive,Billing & Reservation Issues,0,0,1,0,0,0,4
+KP-035-S04,"Hello, we were attending a dance competition in your area and the competition just cancelled this event on us late last night and unfortunately I need to cancel this.",KP-035,4,3,1,guest,True,29,,Apr'26,Thu,10,Yes,Positive,Staff Friendliness & Responsiveness; Billing & Reservation Issues,0,0,0,0,0,0,29
+KP-035-S05,"I see it says I had to cancel by April 17, but I booked this on April 24?",KP-035,5,3,2,guest,True,18,,Apr'26,Thu,10,Yes,Positive,Staff Friendliness & Responsiveness; Billing & Reservation Issues,0,0,0,0,0,0,18
+KP-035-S06,Usually we are allowed 24 hours notice.,KP-035,6,3,3,guest,True,7,,Apr'26,Thu,10,Yes,Positive,Staff Friendliness & Responsiveness; Billing & Reservation Issues,0,0,0,0,0,0,7
+KP-035-S07,Hoping you can help me.,KP-035,7,3,4,guest,True,5,,Apr'26,Thu,10,Yes,Positive,Staff Friendliness & Responsiveness; Billing & Reservation Issues,0,0,0,0,0,0,5
+KP-035-S08,Thank you!,KP-035,8,3,5,guest,True,2,short,Apr'26,Thu,10,Yes,Positive,Staff Friendliness & Responsiveness; Billing & Reservation Issues,0,0,1,0,0,0,2
+KP-035-S10,"Thank you, Will I be getting a refund?",KP-035,10,5,1,guest,True,8,,Apr'26,Thu,10,Yes,Positive,Staff Friendliness & Responsiveness; Billing & Reservation Issues,0,0,0,0,0,0,8
+KP-035-S12,Oh ok.,KP-035,12,7,1,guest,True,2,short,Apr'26,Thu,10,Yes,Positive,Staff Friendliness & Responsiveness; Billing & Reservation Issues,0,0,0,0,0,0,2
+KP-035-S13,Perfect!!,KP-035,13,7,2,guest,True,1,short,Apr'26,Thu,10,Yes,Positive,Staff Friendliness & Responsiveness; Billing & Reservation Issues,0,0,1,1,0,1,1
+KP-035-S14,Thank you so much!!,KP-035,14,7,3,guest,True,4,,Apr'26,Thu,10,Yes,Positive,Staff Friendliness & Responsiveness; Billing & Reservation Issues,0,0,1,0,0,0,4
+KP-035-S15,You just made my day!,KP-035,15,7,4,guest,True,5,,Apr'26,Thu,10,Yes,Positive,Staff Friendliness & Responsiveness; Billing & Reservation Issues,0,0,1,1,0,1,5
+KP-035-S16,Hope you have a great day!!,KP-035,16,7,5,guest,True,6,,Apr'26,Thu,10,Yes,Positive,Staff Friendliness & Responsiveness; Billing & Reservation Issues,0,0,1,0,0,1,6
+KP-035-S17,I Appreciate you!,KP-035,17,7,6,guest,True,3,,Apr'26,Thu,10,Yes,Positive,Staff Friendliness & Responsiveness; Billing & Reservation Issues,0,0,1,0,0,1,3
+KP-036-S01,Hi can you combine my 2 reservations?,KP-036,1,1,1,guest,True,7,,Apr'26,Thu,10,Yes,Positive,Billing & Reservation Issues,0,0,0,0,0,0,7
+KP-036-S02,Confirmation #[redacted] & #[redacted].,KP-036,2,1,2,guest,True,4,,Apr'26,Thu,10,Yes,Positive,Billing & Reservation Issues,0,0,0,0,0,0,4
+KP-036-S05,thank you!,KP-036,5,3,1,guest,True,2,short,Apr'26,Thu,10,Yes,Positive,Billing & Reservation Issues,0,0,1,0,0,0,2
+KP-037-S04,Thank you,KP-037,4,3,1,guest,True,2,short,Apr'26,Thu,11,Yes,Neutral,Check-in/Check-out,0,0,1,0,0,0,2
+KP-038-S03,"Hello, I do not like Connor Home.",KP-038,3,3,1,guest,True,7,,Apr'26,Thu,15,Yes,Negative,Room Assignment & Change Requests,1,1,0,0,0,-1,7
+KP-038-S04,Please change my room to top floor between two rooms.,KP-038,4,3,2,guest,True,10,,Apr'26,Thu,15,Yes,Negative,Room Assignment & Change Requests,0,0,0,0,0,0,10
+KP-038-S05,*corner or next to the elevator,KP-038,5,4,1,guest,True,6,,Apr'26,Thu,15,Yes,Negative,Room Assignment & Change Requests,0,0,0,0,0,0,6
+KP-038-S07,Please change my room from [ROOM] to a different room,KP-038,7,6,1,guest,True,10,,Apr'26,Thu,15,Yes,Negative,Room Assignment & Change Requests,0,1,0,0,0,-1,10
+KP-038-S08,I like between two rooms,KP-038,8,7,1,guest,True,5,,Apr'26,Thu,15,Yes,Negative,Room Assignment & Change Requests,0,0,1,0,0,1,5
+KP-039-S02,Good Morning!,KP-039,2,2,1,guest,True,2,short,May'26,Sat,8,Yes,Positive,Check-in/Check-out,0,0,1,0,0,1,2
+KP-039-S03,We will be arriving a little early about 130.,KP-039,3,2,2,guest,True,9,,May'26,Sat,8,Yes,Positive,Check-in/Check-out,0,0,0,0,0,0,9
+KP-039-S04,I typically use DK but can you assign us to a vacant ready room instead?,KP-039,4,2,3,guest,True,15,,May'26,Sat,8,Yes,Positive,Check-in/Check-out,0,0,0,0,0,0,15
+KP-039-S06,Thank you,KP-039,6,4,1,guest,True,2,short,May'26,Sat,8,Yes,Positive,Check-in/Check-out,0,0,1,0,0,0,2
+KP-040-S01,Room issues,KP-040,1,1,1,guest,True,2,short,May'26,Sat,22,No,Negative,Customer Service & Complaint Resolution; Room Condition & Maintenance; Billing & Reservation Issues,0,1,0,0,0,0,2
+KP-040-S02,The room type reserved was not available.,KP-040,2,2,1,guest,True,7,,May'26,Sat,22,No,Negative,Customer Service & Complaint Resolution; Room Condition & Maintenance; Billing & Reservation Issues,0,0,0,0,0,0,7
+KP-040-S03,They said it was overbooked.,KP-040,3,2,2,guest,True,5,,May'26,Sat,22,No,Negative,Customer Service & Complaint Resolution; Room Condition & Maintenance; Billing & Reservation Issues,0,0,0,0,0,0,5
+KP-040-S04,"And then there is bed bugs in the bed, front desk said there is nothing that can be done",KP-040,4,2,3,guest,True,19,,May'26,Sat,22,No,Negative,Customer Service & Complaint Resolution; Room Condition & Maintenance; Billing & Reservation Issues,1,1,0,0,-1,-1,19
+KP-041-S02,I'm arriving later this afternoon and I currently have res for 1 king and 1 queen rooms.,KP-041,2,2,1,guest,True,17,,May'26,Sun,10,Yes,Negative,Staff Friendliness & Responsiveness; Room Assignment & Change Requests,0,0,0,0,0,0,17
+KP-041-S03,I'd prefer 2 queen's connecting rooms if possible,KP-041,3,2,2,guest,True,8,,May'26,Sun,10,Yes,Negative,Staff Friendliness & Responsiveness; Room Assignment & Change Requests,0,1,0,0,0,0,8
+KP-041-S04,Hello,KP-041,4,3,1,guest,True,1,short,May'26,Sun,10,Yes,Negative,Staff Friendliness & Responsiveness; Room Assignment & Change Requests,0,0,0,0,0,0,1
+KP-041-S05,Hi,KP-041,5,4,1,guest,True,1,short,May'26,Sun,10,Yes,Negative,Staff Friendliness & Responsiveness; Room Assignment & Change Requests,0,0,0,0,0,0,1
+KP-041-S11,Yes that's fine,KP-041,11,9,1,guest,True,3,,May'26,Sun,10,Yes,Negative,Staff Friendliness & Responsiveness; Room Assignment & Change Requests,0,0,1,0,0,0,3
+KP-043-S01,Room request,KP-043,1,1,1,guest,True,2,short,May'26,Tue,12,Yes,Mixed,Customer Service & Complaint Resolution; Staff Friendliness & Responsiveness; Housekeeping & Room Cleanliness,0,0,0,0,0,0,2
+KP-043-S02,Hi - Can I get a fresh blanket for my room ([ROOM])?,KP-043,2,2,1,guest,True,12,,May'26,Tue,12,Yes,Mixed,Customer Service & Complaint Resolution; Staff Friendliness & Responsiveness; Housekeeping & Room Cleanliness,0,0,0,0,0,0,12
+KP-043-S03,I noticed some specks of dirt or other material on the one currently on the bed.,KP-043,3,2,2,guest,True,16,,May'26,Tue,12,Yes,Mixed,Customer Service & Complaint Resolution; Staff Friendliness & Responsiveness; Housekeeping & Room Cleanliness,0,0,0,0,-1,0,16
+KP-043-S04,Thanks!,KP-043,4,2,3,guest,True,1,short,May'26,Tue,12,Yes,Mixed,Customer Service & Complaint Resolution; Staff Friendliness & Responsiveness; Housekeeping & Room Cleanliness,0,0,1,0,0,0,1
+KP-043-S08,Thank you!,KP-043,8,5,1,guest,True,2,short,May'26,Tue,12,Yes,Mixed,Customer Service & Complaint Resolution; Staff Friendliness & Responsiveness; Housekeeping & Room Cleanliness,0,0,1,0,0,0,2
+KP-043-S09,No worries.,KP-043,9,5,2,guest,True,2,short,May'26,Tue,12,Yes,Mixed,Customer Service & Complaint Resolution; Staff Friendliness & Responsiveness; Housekeeping & Room Cleanliness,0,0,1,0,0,0,2
+KP-043-S11,Room request,KP-043,11,7,1,guest,True,2,short,May'26,Tue,12,Yes,Mixed,Customer Service & Complaint Resolution; Staff Friendliness & Responsiveness; Housekeeping & Room Cleanliness,0,0,0,0,0,0,2
+KP-043-S12,Hi there- I had requested a fresh blanket for my room earlier today.,KP-043,12,8,1,guest,True,13,,May'26,Tue,12,Yes,Mixed,Customer Service & Complaint Resolution; Staff Friendliness & Responsiveness; Housekeeping & Room Cleanliness,0,0,0,0,0,0,13
+KP-043-S13,My room is [ROOM].,KP-043,13,8,2,guest,True,4,,May'26,Tue,12,Yes,Mixed,Customer Service & Complaint Resolution; Staff Friendliness & Responsiveness; Housekeeping & Room Cleanliness,0,0,0,0,0,0,4
+KP-043-S14,Can you have someone bring one up?,KP-043,14,8,3,guest,True,7,,May'26,Tue,12,Yes,Mixed,Customer Service & Complaint Resolution; Staff Friendliness & Responsiveness; Housekeeping & Room Cleanliness,0,0,0,0,0,0,7
+KP-043-S15,I'm not in my room now so if they could just leave it on the bed that would be great.,KP-043,15,8,4,guest,True,20,,May'26,Tue,12,Yes,Mixed,Customer Service & Complaint Resolution; Staff Friendliness & Responsiveness; Housekeeping & Room Cleanliness,1,1,0,0,0,0,20
+KP-043-S16,I notified the current one has dirt and stains on it.,KP-043,16,8,5,guest,True,11,,May'26,Tue,12,Yes,Mixed,Customer Service & Complaint Resolution; Staff Friendliness & Responsiveness; Housekeeping & Room Cleanliness,0,0,0,0,0,0,11
+KP-043-S17,Thanks!,KP-043,17,8,6,guest,True,1,short,May'26,Tue,12,Yes,Mixed,Customer Service & Complaint Resolution; Staff Friendliness & Responsiveness; Housekeeping & Room Cleanliness,0,0,1,0,0,0,1
+KP-044-S02,Thx,KP-044,2,2,1,guest,True,1,short,May'26,Tue,12,No,Neutral,Billing & Reservation Issues,0,0,1,0,0,0,1
+KP-044-S03,Thx,KP-044,3,3,1,guest,True,1,short,May'26,Tue,12,No,Neutral,Billing & Reservation Issues,0,0,1,0,0,0,1
+KP-045-S04,Hello?,KP-045,4,2,1,guest,True,1,short,May'26,Tue,17,No,Negative,Staff Friendliness & Responsiveness; Billing & Reservation Issues,0,0,0,0,0,0,1
+KP-046-S01,Connect with team member,KP-046,1,1,1,guest,True,4,,May'26,Wed,9,No,Neutral,Hotel Facilities & Amenities,0,0,0,0,0,1,4
+KP-046-S02,Good morning.,KP-046,2,2,1,guest,True,2,short,May'26,Wed,9,No,Neutral,Hotel Facilities & Amenities,0,0,1,0,0,0,2
+KP-046-S03,"We will be arriving tomorrow and staying in rooms [ROOM], [ROOM] & [ROOM].",KP-046,3,2,2,guest,True,13,,May'26,Wed,9,No,Neutral,Hotel Facilities & Amenities,0,0,0,0,0,0,13
+KP-046-S04,Can you please make sure all three rooms are feather free?,KP-046,4,2,3,guest,True,11,,May'26,Wed,9,No,Neutral,Hotel Facilities & Amenities,0,0,0,0,0,0,11
+KP-046-S05,We all have feather allergies in these rooms.,KP-046,5,2,4,guest,True,8,,May'26,Wed,9,No,Neutral,Hotel Facilities & Amenities,0,0,0,0,0,0,8
+KP-046-S06,Thank you.,KP-046,6,2,5,guest,True,2,short,May'26,Wed,9,No,Neutral,Hotel Facilities & Amenities,0,0,1,0,0,0,2
+KP-048-S02,"I need to change this from a two night reservation to a one night reservation, now arriving on May 14.",KP-048,2,2,1,guest,True,20,,May'26,Wed,18,No,Neutral,Staff Friendliness & Responsiveness; Billing & Reservation Issues,0,0,0,0,0,0,20
+KP-048-S03,Hello?,KP-048,3,3,1,guest,True,1,short,May'26,Wed,18,No,Neutral,Staff Friendliness & Responsiveness; Billing & Reservation Issues,0,0,0,0,0,0,1
+KP-049-S02,Hello!,KP-049,2,2,1,guest,True,1,short,May'26,Thu,11,No,Neutral,Check-in/Check-out,0,0,0,0,0,0,1
+KP-049-S03,I requested an early check in for my stay beginning tomorrow but was told it could not be promised.,KP-049,3,2,2,guest,True,19,,May'26,Thu,11,No,Neutral,Check-in/Check-out,0,0,0,0,0,0,19
+KP-049-S04,I was wondering when I would be notified if I would be able to do the early check in.,KP-049,4,2,3,guest,True,19,,May'26,Thu,11,No,Neutral,Check-in/Check-out,0,0,0,0,0,0,19
+KP-049-S05,Thank you,KP-049,5,2,4,guest,True,2,short,May'26,Thu,11,No,Neutral,Check-in/Check-out,0,0,1,0,0,0,2
+KP-049-S06,The confirmation number is [redacted],KP-049,6,3,1,guest,True,5,,May'26,Thu,11,No,Neutral,Check-in/Check-out,0,0,0,0,0,0,5
+KP-050-S01,Speak to a representative,KP-050,1,1,1,guest,True,4,,May'26,Fri,12,No,Neutral,Billing & Reservation Issues,0,0,0,0,0,0,4
+KP-050-S02,I am supposed to be checking in today.,KP-050,2,2,1,guest,True,8,,May'26,Fri,12,No,Neutral,Billing & Reservation Issues,0,0,0,0,0,0,8
+KP-050-S03,I am sick and can no longer come.,KP-050,3,2,2,guest,True,8,,May'26,Fri,12,No,Neutral,Billing & Reservation Issues,0,0,0,0,0,0,8
+KP-051-S02,I'm looking to request a late check out for my reservation,KP-051,2,2,1,guest,True,11,,May'26,Sat,19,No,Neutral,Check-in/Check-out,0,0,0,0,0,0,11
+KP-052-S02,Is room [ROOM] next to the elevators?,KP-052,2,2,1,guest,True,7,,May'26,Sat,20,No,Neutral,Room Assignment & Change Requests,0,0,0,0,0,0,7
+KP-052-S03,"If so, could I move as far away as possible from the elevators on floor 7?",KP-052,3,2,2,guest,True,16,,May'26,Sat,20,No,Neutral,Room Assignment & Change Requests,0,0,0,0,0,0,16
