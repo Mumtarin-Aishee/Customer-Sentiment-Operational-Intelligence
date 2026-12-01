@@ -153,7 +153,7 @@ Matrices behind the heatmaps: [`4_emotion_analysis_lx/`](4_emotion_analysis_lx/)
 - **Chats:** Claude read four polite "thank you" chats as Positive where the rater saw routine requests (Neutral). It also labelled three frustrated chats as Neutral that the rater saw as Negative.
 - At the aspect level, Claude's main slip in chats is reading some neutral requests as complaints. Neutral recall there is 69%.
 
-### How the aspect check counts hits and misses
+**How the aspect check counts hits and misses**
 
 - **TP (true positive):** Claude and the rater both tag the same area.
 - **FP (false positive):** Claude tags an area the rater says is not there.
