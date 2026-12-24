@@ -114,7 +114,7 @@ Matrices behind the heatmaps: [`4_emotion_analysis_lx/`](4_emotion_analysis_lx/)
 ### So what for management : highest operational priority
 
 1. **Pests and maintenance are the reputation risk.** They show up in both channels, in reviews they are always negative, and pests carry the strongest emotion of any issue (93% Discontent, 60% Anger).
-2. **Room assignment needs attention** Need further analysis to find out ways to improve.
+2. **Room assignment carries the strongest negative emotion** However, the sample data is small. Need further analysis to find out ways to improve.
 3. **Digital-key problems are almost invisible in public reviews** but are the most common facilities request in chat (5 of 7 facilities chats). Fixing them is a quiet operational win.
 4. **Chat response time is the biggest service gap** guests experience during the stay.
 
