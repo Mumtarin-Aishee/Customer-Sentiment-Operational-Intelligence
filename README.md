@@ -2,7 +2,7 @@
 
 Turning two messy guest-feedback sources (public reviews and private guest-messaging chats) into an analytics-ready, human-validated dataset that tells a hotel what to fix first, and how strongly guests feel about it.
 
-**Stack:** Claude (LLM as annotator) · Linguistic eXtractor (LX; Ludwig et al., 2026) for sentence-level emotion · Excel (live formulas, charts) · Gmail / Google Drive connectors · human blind validation · confusion matrix for result evaluation
+**Stack:** Claude (LLM as annotator, de-identifier) · Linguistic eXtractor (LX; Ludwig et al., 2026) for sentence-level emotion · Excel (live formulas, charts) · Gmail / Google Drive connectors · human blind validation · confusion matrix for result evaluation
 
 ## Contents
 
@@ -60,7 +60,6 @@ Turning two messy guest-feedback sources (public reviews and private guest-messa
 This is real hotel data. Before anything was shared:
 - the hotel, brand, location, guests, staff, room numbers and original IDs were replaced with placeholders (`[HOTEL]`, `Guest-01`, `TA-001`, `KP-001`…);
 - exact dates were reduced to month;
-- a regex scan confirmed that no identifiers were left.
 
 The published datasets contain anonymized review and chat text. Review wording is otherwise verbatim, so a sentence searched on the review site may still lead back to the original review. The sentence-level LX outputs in `1_dataset/` repeat the same anonymized text split into sentences, so the same caveat applies.
 
