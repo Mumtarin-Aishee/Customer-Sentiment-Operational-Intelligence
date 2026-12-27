@@ -101,8 +101,8 @@ Reviews and guest chat messages were split into sentences. Each sentence was sco
 **Emotion-Matrix findings :  Root Causes behind Pain Points**
 
 1. **Pests are the most severe issue.** Tripadvisor (n=15 sentences): 60% Anger, 93% Discontent, Trust −0.47, against a baseline of 26% Anger and 41% Discontent across all review sentences (n=421).
-2. Room Assignment appears with lowest trust in reviews and 39%  Discontent in chat
-3. LX could not measure emotions regarding Staff responsiveness since there was no response on customer queries/complaints due to silence.  
+2. Room Assignment appears with strongest negative emotions and lowest trust in reviews. However, the frequency of the room assignment related incidents appears low in aspect-basedanalysis.  
+3. One of the most frequent pain points that appeared in Kipsu was lack of staff responsiveness. However, LX could not measure emotions regarding Staff responsiveness since there was no response on customer queries/complaints due to silence.  
 4. **Strengths:** Breakfast (88% Contentment, Sentiment +0.52, n=25) and Location (Sentiment +0.52, lowest Anger at 2%, n=44).
 
 Matrices behind the heatmaps: [`4_emotion_analysis_lx/`](4_emotion_analysis_lx/).
